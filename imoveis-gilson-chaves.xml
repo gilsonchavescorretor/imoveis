@@ -1,0 +1,2095 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Carga xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+<Imoveis>
+<Imovel>
+<Creci>35441</Creci>
+<CodigoCliente>35441</CodigoCliente>
+<CodigoImovel>GC001</CodigoImovel>
+<TipoImovel>Casa</TipoImovel>
+<SubTipoImovel>Casa Padrão</SubTipoImovel>
+<CategoriaImovel>Térrea</CategoriaImovel>
+<Cidade><![CDATA[Governador Valadares]]></Cidade>
+<Bairro><![CDATA[Belvedere]]></Bairro>
+<CEP>35010040</CEP>
+<UF>MG</UF>
+<PrecoVenda>745000.00</PrecoVenda>
+<PrecoLocacao></PrecoLocacao>
+<PrecoLocacaoTemporada></PrecoLocacaoTemporada>
+<AreaUtil>251.08</AreaUtil>
+<AreaTotal>150</AreaTotal>
+<UnidadeMetrica>M2</UnidadeMetrica>
+<QtdDormitorios>3</QtdDormitorios>
+<QtdSuites>1</QtdSuites>
+<QtdBanheiros>2</QtdBanheiros>
+<Observacao><![CDATA[PROMOÇÃO: de R$ 850.000 por R$ 745.000. Casa térrea com garagem subterrânea no Belvedere — Belvedere, Governador Valadares/MG. 1 suíte + 2 dormitórios, banheiros com móveis planejados e espelhos, garagem subterrânea e lazer, espaço gourmet e lavabo. Construção total de 251,08 m² (residencial 90,43 m² e subsolo 160,65 m²) em terreno de 150 m². Endereço e visita pessoalmente, mediante agendamento. Gílson Chaves — construtor e corretor de imóveis, CRECI-MG 35.441 — WhatsApp (33) 98851-7855.]]></Observacao>
+<TipoOferta>1</TipoOferta>
+<Fotos>
+<Foto>
+<NomeArquivo>GC001.jpg</NomeArquivo>
+<URLArquivo>https://gilsonchavescorretor.github.io/imoveis/GC001.jpg</URLArquivo>
+<Principal>1</Principal>
+<Alterada>0</Alterada>
+</Foto>
+</Fotos>
+</Imovel>
+<Imovel>
+<Creci>35441</Creci>
+<CodigoCliente>35441</CodigoCliente>
+<CodigoImovel>GC002</CodigoImovel>
+<TipoImovel>Casa</TipoImovel>
+<SubTipoImovel>Casa Padrão</SubTipoImovel>
+<CategoriaImovel>Duplex</CategoriaImovel>
+<Cidade><![CDATA[Governador Valadares]]></Cidade>
+<Bairro><![CDATA[Lagoa Santa]]></Bairro>
+<CEP>35010040</CEP>
+<UF>MG</UF>
+<PrecoVenda>1700000.00</PrecoVenda>
+<PrecoLocacao></PrecoLocacao>
+<PrecoLocacaoTemporada></PrecoLocacaoTemporada>
+<AreaUtil>190</AreaUtil>
+<UnidadeMetrica>M2</UnidadeMetrica>
+<QtdDormitorios>3</QtdDormitorios>
+<QtdSuites>3</QtdSuites>
+<QtdBanheiros>4</QtdBanheiros>
+<QtdVagas>2</QtdVagas>
+<Observacao><![CDATA[Casa duplex de alto padrão na Lagoa Santa — Lagoa Santa, Governador Valadares/MG. Cerca de 190 m² de área construída, fachada imponente com sacada e guarda-corpo em pele de vidro, 3 suítes (1 master com sacada), área gourmet, banheiro social, garagem para 2 veículos e usina fotovoltaica. Endereço e visita pessoalmente, mediante agendamento. Gílson Chaves — construtor e corretor de imóveis, CRECI-MG 35.441 — WhatsApp (33) 98851-7855.]]></Observacao>
+<TipoOferta>1</TipoOferta>
+<Fotos>
+<Foto>
+<NomeArquivo>GC002.jpg</NomeArquivo>
+<URLArquivo>https://gilsonchavescorretor.github.io/imoveis/GC002.jpg</URLArquivo>
+<Principal>1</Principal>
+<Alterada>0</Alterada>
+</Foto>
+</Fotos>
+</Imovel>
+<Imovel>
+<Creci>35441</Creci>
+<CodigoCliente>35441</CodigoCliente>
+<CodigoImovel>GC003</CodigoImovel>
+<TipoImovel>Casa</TipoImovel>
+<SubTipoImovel>Casa Padrão</SubTipoImovel>
+<CategoriaImovel>Térrea</CategoriaImovel>
+<Cidade><![CDATA[Governador Valadares]]></Cidade>
+<Bairro><![CDATA[Parque Olímpico]]></Bairro>
+<CEP>35010040</CEP>
+<UF>MG</UF>
+<PrecoVenda>1000000.00</PrecoVenda>
+<PrecoLocacao></PrecoLocacao>
+<PrecoLocacaoTemporada></PrecoLocacaoTemporada>
+<AreaUtil>138</AreaUtil>
+<AreaTotal>200</AreaTotal>
+<UnidadeMetrica>M2</UnidadeMetrica>
+<QtdDormitorios>3</QtdDormitorios>
+<QtdSuites>1</QtdSuites>
+<QtdBanheiros>2</QtdBanheiros>
+<Piscina>1</Piscina>
+<Observacao><![CDATA[Casa térrea com piscina em lote inteiro no Parque Olímpico — Parque Olímpico, Governador Valadares/MG. 138 m² de área construída em lote de 200 m², piscina com hidromassagem, cascata e iluminação, 1 suíte master + 2 dormitórios, cozinha integrada à área gourmet, lavabo e banheiro social. Endereço e visita pessoalmente, mediante agendamento. Gílson Chaves — construtor e corretor de imóveis, CRECI-MG 35.441 — WhatsApp (33) 98851-7855.]]></Observacao>
+<TipoOferta>1</TipoOferta>
+<Fotos>
+<Foto>
+<NomeArquivo>GC003.jpg</NomeArquivo>
+<URLArquivo>https://gilsonchavescorretor.github.io/imoveis/GC003.jpg</URLArquivo>
+<Principal>1</Principal>
+<Alterada>0</Alterada>
+</Foto>
+</Fotos>
+</Imovel>
+<Imovel>
+<Creci>35441</Creci>
+<CodigoCliente>35441</CodigoCliente>
+<CodigoImovel>GC004</CodigoImovel>
+<TipoImovel>Casa</TipoImovel>
+<SubTipoImovel>Casa Padrão</SubTipoImovel>
+<CategoriaImovel>Térrea</CategoriaImovel>
+<Cidade><![CDATA[Governador Valadares]]></Cidade>
+<Bairro><![CDATA[Morada do Vale]]></Bairro>
+<CEP>35010040</CEP>
+<UF>MG</UF>
+<PrecoVenda>1500000.00</PrecoVenda>
+<PrecoLocacao></PrecoLocacao>
+<PrecoLocacaoTemporada></PrecoLocacaoTemporada>
+<AreaUtil>176</AreaUtil>
+<AreaTotal>240</AreaTotal>
+<UnidadeMetrica>M2</UnidadeMetrica>
+<QtdDormitorios>3</QtdDormitorios>
+<QtdSuites>1</QtdSuites>
+<QtdBanheiros>2</QtdBanheiros>
+<QtdVagas>2</QtdVagas>
+<Piscina>1</Piscina>
+<Observacao><![CDATA[Casa térrea com piscina em lote inteiro no Morada do Vale — Morada do Vale, Governador Valadares/MG. 176 m² de área construída em lote de 240 m², piscina com hidromassagem, cascata e iluminação, 1 suíte master + 2 dormitórios, cozinha integrada à área gourmet, lavabo, banheiro social e garagem para duas caminhonetes. Endereço e visita pessoalmente, mediante agendamento. Gílson Chaves — construtor e corretor de imóveis, CRECI-MG 35.441 — WhatsApp (33) 98851-7855.]]></Observacao>
+<TipoOferta>1</TipoOferta>
+<Fotos>
+<Foto>
+<NomeArquivo>GC004.jpg</NomeArquivo>
+<URLArquivo>https://gilsonchavescorretor.github.io/imoveis/GC004.jpg</URLArquivo>
+<Principal>1</Principal>
+<Alterada>0</Alterada>
+</Foto>
+</Fotos>
+</Imovel>
+<Imovel>
+<Creci>35441</Creci>
+<CodigoCliente>35441</CodigoCliente>
+<CodigoImovel>GC005</CodigoImovel>
+<TipoImovel>Apartamento</TipoImovel>
+<SubTipoImovel>Apartamento Padrão</SubTipoImovel>
+<CategoriaImovel>Padrão</CategoriaImovel>
+<Cidade><![CDATA[Governador Valadares]]></Cidade>
+<Bairro><![CDATA[Nossa Senhora das Graças]]></Bairro>
+<CEP>35010040</CEP>
+<UF>MG</UF>
+<PrecoVenda>330000.00</PrecoVenda>
+<PrecoLocacao></PrecoLocacao>
+<PrecoLocacaoTemporada></PrecoLocacaoTemporada>
+<PrecoCondominio>260.00</PrecoCondominio>
+<AreaUtil>53.40</AreaUtil>
+<UnidadeMetrica>M2</UnidadeMetrica>
+<QtdDormitorios>2</QtdDormitorios>
+<QtdBanheiros>1</QtdBanheiros>
+<QtdVagas>1</QtdVagas>
+<Observacao><![CDATA[PROMOÇÃO: de R$ 350.000 por R$ 330.000. Apartamento com elevador e garagem coberta no Nossa Senhora das Graças — Nossa Senhora das Graças, Governador Valadares/MG. 53,40 m² de área privativa, 2 dormitórios, sala de estar e jantar com sacada, banheiro social, 1 vaga de garagem coberta, elevador e móveis planejados na cozinha e no banheiro social. Pertinho do centro. Condomínio de R$ 260. Endereço e visita pessoalmente, mediante agendamento. Gílson Chaves — construtor e corretor de imóveis, CRECI-MG 35.441 — WhatsApp (33) 98851-7855.]]></Observacao>
+<TipoOferta>1</TipoOferta>
+<Fotos>
+<Foto>
+<NomeArquivo>GC005.jpg</NomeArquivo>
+<URLArquivo>https://gilsonchavescorretor.github.io/imoveis/GC005.jpg</URLArquivo>
+<Principal>1</Principal>
+<Alterada>0</Alterada>
+</Foto>
+</Fotos>
+</Imovel>
+<Imovel>
+<Creci>35441</Creci>
+<CodigoCliente>35441</CodigoCliente>
+<CodigoImovel>GC006</CodigoImovel>
+<TipoImovel>Casa</TipoImovel>
+<SubTipoImovel>Casa Padrão</SubTipoImovel>
+<CategoriaImovel>Padrão</CategoriaImovel>
+<Cidade><![CDATA[Governador Valadares]]></Cidade>
+<Bairro><![CDATA[Belvedere]]></Bairro>
+<CEP>35010040</CEP>
+<UF>MG</UF>
+<PrecoVenda>1350000.00</PrecoVenda>
+<PrecoLocacao></PrecoLocacao>
+<PrecoLocacaoTemporada></PrecoLocacaoTemporada>
+<AreaUtil>274</AreaUtil>
+<UnidadeMetrica>M2</UnidadeMetrica>
+<QtdDormitorios>3</QtdDormitorios>
+<QtdSuites>3</QtdSuites>
+<QtdVagas>2</QtdVagas>
+<Piscina>1</Piscina>
+<Observacao><![CDATA[Casa de alto padrão no Belvedere com piscina — Belvedere, Governador Valadares/MG. 274 m² de área construída, 3 suítes (1 master, todas com sacada), lavabo, área gourmet com despensa, piscina com hidromassagem e cascata e garagem para 2 veículos. Endereço e visita pessoalmente, mediante agendamento. Gílson Chaves — construtor e corretor de imóveis, CRECI-MG 35.441 — WhatsApp (33) 98851-7855.]]></Observacao>
+<TipoOferta>1</TipoOferta>
+<Fotos>
+<Foto>
+<NomeArquivo>GC006.jpg</NomeArquivo>
+<URLArquivo>https://gilsonchavescorretor.github.io/imoveis/GC006.jpg</URLArquivo>
+<Principal>1</Principal>
+<Alterada>0</Alterada>
+</Foto>
+</Fotos>
+</Imovel>
+<Imovel>
+<Creci>35441</Creci>
+<CodigoCliente>35441</CodigoCliente>
+<CodigoImovel>GC007</CodigoImovel>
+<TipoImovel>Casa</TipoImovel>
+<SubTipoImovel>Casa Padrão</SubTipoImovel>
+<CategoriaImovel>Padrão</CategoriaImovel>
+<Cidade><![CDATA[Governador Valadares]]></Cidade>
+<Bairro><![CDATA[Grã Duquesa]]></Bairro>
+<CEP>35010040</CEP>
+<UF>MG</UF>
+<PrecoVenda>4000000.00</PrecoVenda>
+<PrecoLocacao></PrecoLocacao>
+<PrecoLocacaoTemporada></PrecoLocacaoTemporada>
+<AreaUtil>495</AreaUtil>
+<AreaTotal>300</AreaTotal>
+<UnidadeMetrica>M2</UnidadeMetrica>
+<QtdDormitorios>4</QtdDormitorios>
+<QtdSuites>4</QtdSuites>
+<QtdBanheiros>6</QtdBanheiros>
+<QtdVagas>8</QtdVagas>
+<Piscina>1</Piscina>
+<Observacao><![CDATA[Mansão de altíssimo padrão em lote inteiro na Grã Duquesa — Grã Duquesa, Governador Valadares/MG. 4 suítes (1 master com sacada e vista para a Ibituruna), home office, 2 lavabos, área gourmet coberta, piscina linear com borda infinita, aquecimento e hidromassagem, garagem para 8 veículos e usina fotovoltaica. Endereço e visita pessoalmente, mediante agendamento. Gílson Chaves — construtor e corretor de imóveis, CRECI-MG 35.441 — WhatsApp (33) 98851-7855.]]></Observacao>
+<TipoOferta>1</TipoOferta>
+<Fotos>
+<Foto>
+<NomeArquivo>GC007.jpg</NomeArquivo>
+<URLArquivo>https://gilsonchavescorretor.github.io/imoveis/GC007.jpg</URLArquivo>
+<Principal>1</Principal>
+<Alterada>0</Alterada>
+</Foto>
+</Fotos>
+</Imovel>
+<Imovel>
+<Creci>35441</Creci>
+<CodigoCliente>35441</CodigoCliente>
+<CodigoImovel>GC008</CodigoImovel>
+<TipoImovel>Casa</TipoImovel>
+<SubTipoImovel>Casa Padrão</SubTipoImovel>
+<CategoriaImovel>Padrão</CategoriaImovel>
+<Cidade><![CDATA[Governador Valadares]]></Cidade>
+<Bairro><![CDATA[Morada do Vale]]></Bairro>
+<CEP>35010040</CEP>
+<UF>MG</UF>
+<PrecoVenda>1500000.00</PrecoVenda>
+<PrecoLocacao></PrecoLocacao>
+<PrecoLocacaoTemporada></PrecoLocacaoTemporada>
+<AreaUtil>335</AreaUtil>
+<AreaTotal>240</AreaTotal>
+<UnidadeMetrica>M2</UnidadeMetrica>
+<QtdDormitorios>4</QtdDormitorios>
+<QtdSuites>1</QtdSuites>
+<QtdVagas>8</QtdVagas>
+<Observacao><![CDATA[Casa de alto padrão em lote inteiro no Morada do Vale — Morada do Vale, Governador Valadares/MG. 335 m² de área construída em lote de 240 m², 1 suíte master com sacada + 3 dormitórios, garagem subterrânea para até 8 veículos, salão de festas, varanda gourmet e usina fotovoltaica. Endereço e visita pessoalmente, mediante agendamento. Gílson Chaves — construtor e corretor de imóveis, CRECI-MG 35.441 — WhatsApp (33) 98851-7855.]]></Observacao>
+<TipoOferta>1</TipoOferta>
+<Fotos>
+<Foto>
+<NomeArquivo>GC008.jpg</NomeArquivo>
+<URLArquivo>https://gilsonchavescorretor.github.io/imoveis/GC008.jpg</URLArquivo>
+<Principal>1</Principal>
+<Alterada>0</Alterada>
+</Foto>
+</Fotos>
+</Imovel>
+<Imovel>
+<Creci>35441</Creci>
+<CodigoCliente>35441</CodigoCliente>
+<CodigoImovel>GC009</CodigoImovel>
+<TipoImovel>Casa</TipoImovel>
+<SubTipoImovel>Casa Padrão</SubTipoImovel>
+<CategoriaImovel>Térrea</CategoriaImovel>
+<Cidade><![CDATA[Governador Valadares]]></Cidade>
+<Bairro><![CDATA[Morada do Vale]]></Bairro>
+<CEP>35010040</CEP>
+<UF>MG</UF>
+<PrecoVenda>1450000.00</PrecoVenda>
+<PrecoLocacao></PrecoLocacao>
+<PrecoLocacaoTemporada></PrecoLocacaoTemporada>
+<AreaUtil>155</AreaUtil>
+<AreaTotal>234.15</AreaTotal>
+<UnidadeMetrica>M2</UnidadeMetrica>
+<QtdDormitorios>3</QtdDormitorios>
+<QtdSuites>1</QtdSuites>
+<QtdBanheiros>2</QtdBanheiros>
+<QtdVagas>2</QtdVagas>
+<Piscina>1</Piscina>
+<Observacao><![CDATA[Casa térrea de alto padrão em lote inteiro no Morada do Vale — Morada do Vale, Governador Valadares/MG. 155 m² de área construída em lote de 234,15 m², piscina com hidromassagem, cascata e iluminação, 1 suíte master com closet + 2 dormitórios, lavabo, área gourmet coberta e garagem para 2 veículos. Endereço e visita pessoalmente, mediante agendamento. Gílson Chaves — construtor e corretor de imóveis, CRECI-MG 35.441 — WhatsApp (33) 98851-7855.]]></Observacao>
+<TipoOferta>1</TipoOferta>
+<Fotos>
+<Foto>
+<NomeArquivo>GC009.jpg</NomeArquivo>
+<URLArquivo>https://gilsonchavescorretor.github.io/imoveis/GC009.jpg</URLArquivo>
+<Principal>1</Principal>
+<Alterada>0</Alterada>
+</Foto>
+</Fotos>
+</Imovel>
+<Imovel>
+<Creci>35441</Creci>
+<CodigoCliente>35441</CodigoCliente>
+<CodigoImovel>GC010</CodigoImovel>
+<TipoImovel>Casa</TipoImovel>
+<SubTipoImovel>Casa Padrão</SubTipoImovel>
+<CategoriaImovel>Padrão</CategoriaImovel>
+<Cidade><![CDATA[Governador Valadares]]></Cidade>
+<Bairro><![CDATA[Grã Duquesa]]></Bairro>
+<CEP>35010040</CEP>
+<UF>MG</UF>
+<PrecoVenda>2800000.00</PrecoVenda>
+<PrecoLocacao></PrecoLocacao>
+<PrecoLocacaoTemporada></PrecoLocacaoTemporada>
+<AreaUtil>374.12</AreaUtil>
+<AreaTotal>300</AreaTotal>
+<UnidadeMetrica>M2</UnidadeMetrica>
+<QtdVagas>10</QtdVagas>
+<Piscina>1</Piscina>
+<Observacao><![CDATA[Casa de alto padrão em lote inteiro na Grã Duquesa — Grã Duquesa, Governador Valadares/MG. 374,12 m² de área construída em lote de 300 m², garagem para até 10 veículos, sala de jantar integrada à área gourmet, lavabo, piscina com hidromassagem, cascata e iluminação e salão de festas. Endereço e visita pessoalmente, mediante agendamento. Gílson Chaves — construtor e corretor de imóveis, CRECI-MG 35.441 — WhatsApp (33) 98851-7855.]]></Observacao>
+<TipoOferta>1</TipoOferta>
+<Fotos>
+<Foto>
+<NomeArquivo>GC010.jpg</NomeArquivo>
+<URLArquivo>https://gilsonchavescorretor.github.io/imoveis/GC010.jpg</URLArquivo>
+<Principal>1</Principal>
+<Alterada>0</Alterada>
+</Foto>
+</Fotos>
+</Imovel>
+<Imovel>
+<Creci>35441</Creci>
+<CodigoCliente>35441</CodigoCliente>
+<CodigoImovel>GC011</CodigoImovel>
+<TipoImovel>Casa</TipoImovel>
+<SubTipoImovel>Casa Padrão</SubTipoImovel>
+<CategoriaImovel>Padrão</CategoriaImovel>
+<Cidade><![CDATA[Governador Valadares]]></Cidade>
+<Bairro><![CDATA[Santo Agostinho]]></Bairro>
+<CEP>35010040</CEP>
+<UF>MG</UF>
+<PrecoVenda>4300000.00</PrecoVenda>
+<PrecoLocacao></PrecoLocacao>
+<PrecoLocacaoTemporada></PrecoLocacaoTemporada>
+<AreaUtil>380</AreaUtil>
+<AreaTotal>400</AreaTotal>
+<UnidadeMetrica>M2</UnidadeMetrica>
+<QtdDormitorios>4</QtdDormitorios>
+<QtdSuites>4</QtdSuites>
+<QtdVagas>2</QtdVagas>
+<Piscina>1</Piscina>
+<Observacao><![CDATA[Mansão de altíssimo padrão no Santo Agostinho — Santo Agostinho, Governador Valadares/MG. 380 m² de área construída em lote de 400 m², 4 suítes (1 master), elevador, garagem coberta para 2 veículos, piscina com hidromassagem, cascata e iluminação e área gourmet coberta. Endereço e visita pessoalmente, mediante agendamento. Gílson Chaves — construtor e corretor de imóveis, CRECI-MG 35.441 — WhatsApp (33) 98851-7855.]]></Observacao>
+<TipoOferta>1</TipoOferta>
+<Fotos>
+<Foto>
+<NomeArquivo>GC011.jpg</NomeArquivo>
+<URLArquivo>https://gilsonchavescorretor.github.io/imoveis/GC011.jpg</URLArquivo>
+<Principal>1</Principal>
+<Alterada>0</Alterada>
+</Foto>
+</Fotos>
+</Imovel>
+<Imovel>
+<Creci>35441</Creci>
+<CodigoCliente>35441</CodigoCliente>
+<CodigoImovel>GC012</CodigoImovel>
+<TipoImovel>Casa</TipoImovel>
+<SubTipoImovel>Casa Padrão</SubTipoImovel>
+<CategoriaImovel>Padrão</CategoriaImovel>
+<Cidade><![CDATA[Governador Valadares]]></Cidade>
+<Bairro><![CDATA[Santo Agostinho]]></Bairro>
+<CEP>35010040</CEP>
+<UF>MG</UF>
+<PrecoVenda>3800000.00</PrecoVenda>
+<PrecoLocacao></PrecoLocacao>
+<PrecoLocacaoTemporada></PrecoLocacaoTemporada>
+<AreaUtil>330</AreaUtil>
+<AreaTotal>400</AreaTotal>
+<UnidadeMetrica>M2</UnidadeMetrica>
+<QtdDormitorios>4</QtdDormitorios>
+<QtdSuites>4</QtdSuites>
+<QtdVagas>2</QtdVagas>
+<Piscina>1</Piscina>
+<Observacao><![CDATA[Mansão de altíssimo padrão no Santo Agostinho — Santo Agostinho, Governador Valadares/MG. 330 m² de área construída em lote de 400 m², 4 suítes (1 master), elevador, garagem coberta para 2 veículos, piscina com hidromassagem, cascata e iluminação e área gourmet coberta. Endereço e visita pessoalmente, mediante agendamento. Gílson Chaves — construtor e corretor de imóveis, CRECI-MG 35.441 — WhatsApp (33) 98851-7855.]]></Observacao>
+<TipoOferta>1</TipoOferta>
+<Fotos>
+<Foto>
+<NomeArquivo>GC012.jpg</NomeArquivo>
+<URLArquivo>https://gilsonchavescorretor.github.io/imoveis/GC012.jpg</URLArquivo>
+<Principal>1</Principal>
+<Alterada>0</Alterada>
+</Foto>
+</Fotos>
+</Imovel>
+<Imovel>
+<Creci>35441</Creci>
+<CodigoCliente>35441</CodigoCliente>
+<CodigoImovel>GC013</CodigoImovel>
+<TipoImovel>Casa</TipoImovel>
+<SubTipoImovel>Casa Padrão</SubTipoImovel>
+<CategoriaImovel>Padrão</CategoriaImovel>
+<Cidade><![CDATA[Governador Valadares]]></Cidade>
+<Bairro><![CDATA[Cidade Nova]]></Bairro>
+<CEP>35010040</CEP>
+<UF>MG</UF>
+<PrecoVenda>1200000.00</PrecoVenda>
+<PrecoLocacao></PrecoLocacao>
+<PrecoLocacaoTemporada></PrecoLocacaoTemporada>
+<AreaUtil>231</AreaUtil>
+<UnidadeMetrica>M2</UnidadeMetrica>
+<QtdDormitorios>3</QtdDormitorios>
+<QtdSuites>3</QtdSuites>
+<QtdBanheiros>4</QtdBanheiros>
+<QtdVagas>2</QtdVagas>
+<Piscina>1</Piscina>
+<Observacao><![CDATA[Casa de alto padrão no Cidade Nova (231 m²) — Cidade Nova, Governador Valadares/MG. 231 m² de área construída, 3 suítes (2 com sacada, incluindo master), lavabo, área gourmet coberta, piscina com hidromassagem, cascata e iluminação e garagem para 2 veículos. Endereço e visita pessoalmente, mediante agendamento. Gílson Chaves — construtor e corretor de imóveis, CRECI-MG 35.441 — WhatsApp (33) 98851-7855.]]></Observacao>
+<TipoOferta>1</TipoOferta>
+<Fotos>
+<Foto>
+<NomeArquivo>GC013.jpg</NomeArquivo>
+<URLArquivo>https://gilsonchavescorretor.github.io/imoveis/GC013.jpg</URLArquivo>
+<Principal>1</Principal>
+<Alterada>0</Alterada>
+</Foto>
+</Fotos>
+</Imovel>
+<Imovel>
+<Creci>35441</Creci>
+<CodigoCliente>35441</CodigoCliente>
+<CodigoImovel>GC014</CodigoImovel>
+<TipoImovel>Casa</TipoImovel>
+<SubTipoImovel>Casa Padrão</SubTipoImovel>
+<CategoriaImovel>Padrão</CategoriaImovel>
+<Cidade><![CDATA[Governador Valadares]]></Cidade>
+<Bairro><![CDATA[Cidade Nova]]></Bairro>
+<CEP>35010040</CEP>
+<UF>MG</UF>
+<PrecoVenda>1250000.00</PrecoVenda>
+<PrecoLocacao></PrecoLocacao>
+<PrecoLocacaoTemporada></PrecoLocacaoTemporada>
+<AreaUtil>245</AreaUtil>
+<UnidadeMetrica>M2</UnidadeMetrica>
+<QtdDormitorios>3</QtdDormitorios>
+<QtdSuites>3</QtdSuites>
+<QtdBanheiros>4</QtdBanheiros>
+<QtdVagas>2</QtdVagas>
+<Piscina>1</Piscina>
+<Observacao><![CDATA[Casa de alto padrão no Cidade Nova (245 m²) — Cidade Nova, Governador Valadares/MG. 245 m² de área construída, 3 suítes (2 com sacada, incluindo master), lavabo, área gourmet coberta, piscina com hidromassagem, cascata e iluminação e garagem para 2 veículos. Endereço e visita pessoalmente, mediante agendamento. Gílson Chaves — construtor e corretor de imóveis, CRECI-MG 35.441 — WhatsApp (33) 98851-7855.]]></Observacao>
+<TipoOferta>1</TipoOferta>
+</Imovel>
+<Imovel>
+<Creci>35441</Creci>
+<CodigoCliente>35441</CodigoCliente>
+<CodigoImovel>GC015</CodigoImovel>
+<TipoImovel>Casa</TipoImovel>
+<SubTipoImovel>Casa Padrão</SubTipoImovel>
+<CategoriaImovel>Padrão</CategoriaImovel>
+<Cidade><![CDATA[Governador Valadares]]></Cidade>
+<Bairro><![CDATA[Ilha dos Araújos]]></Bairro>
+<CEP>35010040</CEP>
+<UF>MG</UF>
+<PrecoVenda>3500000.00</PrecoVenda>
+<PrecoLocacao></PrecoLocacao>
+<PrecoLocacaoTemporada></PrecoLocacaoTemporada>
+<AreaUtil>395</AreaUtil>
+<AreaTotal>360</AreaTotal>
+<UnidadeMetrica>M2</UnidadeMetrica>
+<QtdDormitorios>3</QtdDormitorios>
+<QtdSuites>3</QtdSuites>
+<Piscina>1</Piscina>
+<Observacao><![CDATA[Mansão de altíssimo padrão na Ilha dos Araújos — Ilha dos Araújos, Governador Valadares/MG. 395 m² de área construída em lote de 360 m², 3 suítes (2 com sacada e 1 master), sala de TV/home office, piscina com hidromassagem e iluminação e área gourmet. Endereço e visita pessoalmente, mediante agendamento. Gílson Chaves — construtor e corretor de imóveis, CRECI-MG 35.441 — WhatsApp (33) 98851-7855.]]></Observacao>
+<TipoOferta>1</TipoOferta>
+<Fotos>
+<Foto>
+<NomeArquivo>GC015.jpg</NomeArquivo>
+<URLArquivo>https://gilsonchavescorretor.github.io/imoveis/GC015.jpg</URLArquivo>
+<Principal>1</Principal>
+<Alterada>0</Alterada>
+</Foto>
+</Fotos>
+</Imovel>
+<Imovel>
+<Creci>35441</Creci>
+<CodigoCliente>35441</CodigoCliente>
+<CodigoImovel>GC016</CodigoImovel>
+<TipoImovel>Apartamento</TipoImovel>
+<SubTipoImovel>Apartamento Padrão</SubTipoImovel>
+<CategoriaImovel>Padrão</CategoriaImovel>
+<Cidade><![CDATA[Governador Valadares]]></Cidade>
+<Bairro><![CDATA[Esplanadinha]]></Bairro>
+<CEP>35010040</CEP>
+<UF>MG</UF>
+<PrecoVenda>650000.00</PrecoVenda>
+<PrecoLocacao></PrecoLocacao>
+<PrecoLocacaoTemporada></PrecoLocacaoTemporada>
+<PrecoCondominio>990.00</PrecoCondominio>
+<AreaUtil>111.33</AreaUtil>
+<UnidadeMetrica>M2</UnidadeMetrica>
+<QtdDormitorios>4</QtdDormitorios>
+<QtdSuites>2</QtdSuites>
+<QtdBanheiros>3</QtdBanheiros>
+<QtdVagas>2</QtdVagas>
+<Observacao><![CDATA[Apartamento com elevador no Esplanadinha — Esplanadinha, Governador Valadares/MG. 111,33 m² de área privativa, 2 suítes + 2 dormitórios, sala de estar e jantar com sacada, banheiro social, 2 vagas cobertas e 2 elevadores. Condomínio de R$ 990. Endereço e visita pessoalmente, mediante agendamento. Gílson Chaves — construtor e corretor de imóveis, CRECI-MG 35.441 — WhatsApp (33) 98851-7855.]]></Observacao>
+<TipoOferta>1</TipoOferta>
+<Fotos>
+<Foto>
+<NomeArquivo>GC016.jpg</NomeArquivo>
+<URLArquivo>https://gilsonchavescorretor.github.io/imoveis/GC016.jpg</URLArquivo>
+<Principal>1</Principal>
+<Alterada>0</Alterada>
+</Foto>
+</Fotos>
+</Imovel>
+<Imovel>
+<Creci>35441</Creci>
+<CodigoCliente>35441</CodigoCliente>
+<CodigoImovel>GC017</CodigoImovel>
+<TipoImovel>Casa</TipoImovel>
+<SubTipoImovel>Casa Padrão</SubTipoImovel>
+<CategoriaImovel>Padrão</CategoriaImovel>
+<Cidade><![CDATA[Governador Valadares]]></Cidade>
+<Bairro><![CDATA[Morada do Vale]]></Bairro>
+<CEP>35010040</CEP>
+<UF>MG</UF>
+<PrecoVenda>1850000.00</PrecoVenda>
+<PrecoLocacao></PrecoLocacao>
+<PrecoLocacaoTemporada></PrecoLocacaoTemporada>
+<AreaUtil>274</AreaUtil>
+<AreaTotal>300</AreaTotal>
+<UnidadeMetrica>M2</UnidadeMetrica>
+<QtdDormitorios>3</QtdDormitorios>
+<QtdSuites>1</QtdSuites>
+<QtdBanheiros>2</QtdBanheiros>
+<Observacao><![CDATA[Casa de alto padrão em lote inteiro no Morada do Vale — Morada do Vale, Governador Valadares/MG. 274 m² de área construída em lote de 300 m², 1 suíte master + 2 dormitórios, banheiro social e lavabos, área gourmet com churrasqueira e forno de pizza e edícula com home office. Endereço e visita pessoalmente, mediante agendamento. Gílson Chaves — construtor e corretor de imóveis, CRECI-MG 35.441 — WhatsApp (33) 98851-7855.]]></Observacao>
+<TipoOferta>1</TipoOferta>
+<Fotos>
+<Foto>
+<NomeArquivo>GC017.jpg</NomeArquivo>
+<URLArquivo>https://gilsonchavescorretor.github.io/imoveis/GC017.jpg</URLArquivo>
+<Principal>1</Principal>
+<Alterada>0</Alterada>
+</Foto>
+</Fotos>
+</Imovel>
+<Imovel>
+<Creci>35441</Creci>
+<CodigoCliente>35441</CodigoCliente>
+<CodigoImovel>GC018</CodigoImovel>
+<TipoImovel>Apartamento</TipoImovel>
+<SubTipoImovel>Apartamento Padrão</SubTipoImovel>
+<CategoriaImovel>Padrão</CategoriaImovel>
+<Cidade><![CDATA[Governador Valadares]]></Cidade>
+<Bairro><![CDATA[Belvedere]]></Bairro>
+<CEP>35010040</CEP>
+<UF>MG</UF>
+<PrecoVenda>420000.00</PrecoVenda>
+<PrecoLocacao></PrecoLocacao>
+<PrecoLocacaoTemporada></PrecoLocacaoTemporada>
+<PrecoCondominio>250.00</PrecoCondominio>
+<AreaUtil>68</AreaUtil>
+<UnidadeMetrica>M2</UnidadeMetrica>
+<QtdDormitorios>3</QtdDormitorios>
+<QtdBanheiros>1</QtdBanheiros>
+<QtdVagas>1</QtdVagas>
+<Observacao><![CDATA[Apartamento no Belvedere com sacada e terraço gourmet — Belvedere, Governador Valadares/MG. 68 m² de área privativa, 3 dormitórios (1 com sacada), banheiro social, terraço com área gourmet e 1 vaga coberta. Acesso por escada. Condomínio de R$ 250. Endereço e visita pessoalmente, mediante agendamento. Gílson Chaves — construtor e corretor de imóveis, CRECI-MG 35.441 — WhatsApp (33) 98851-7855.]]></Observacao>
+<TipoOferta>1</TipoOferta>
+<Fotos>
+<Foto>
+<NomeArquivo>GC018.jpg</NomeArquivo>
+<URLArquivo>https://gilsonchavescorretor.github.io/imoveis/GC018.jpg</URLArquivo>
+<Principal>1</Principal>
+<Alterada>0</Alterada>
+</Foto>
+</Fotos>
+</Imovel>
+<Imovel>
+<Creci>35441</Creci>
+<CodigoCliente>35441</CodigoCliente>
+<CodigoImovel>GC019</CodigoImovel>
+<TipoImovel>Flat/Aparthotel</TipoImovel>
+<SubTipoImovel>Flat</SubTipoImovel>
+<CategoriaImovel>Padrão</CategoriaImovel>
+<Cidade><![CDATA[Governador Valadares]]></Cidade>
+<Bairro><![CDATA[Morada do Acampamento]]></Bairro>
+<CEP>35010040</CEP>
+<UF>MG</UF>
+<PrecoVenda>400000.00</PrecoVenda>
+<PrecoLocacao></PrecoLocacao>
+<PrecoLocacaoTemporada></PrecoLocacaoTemporada>
+<PrecoCondominio>2277.00</PrecoCondominio>
+<AreaUtil>42.50</AreaUtil>
+<UnidadeMetrica>M2</UnidadeMetrica>
+<QtdDormitorios>1</QtdDormitorios>
+<QtdSuites>1</QtdSuites>
+<QtdBanheiros>1</QtdBanheiros>
+<QtdVagas>1</QtdVagas>
+<Piscina>1</Piscina>
+<Mobiliado>1</Mobiliado>
+<Observacao><![CDATA[Flat mobiliado no San Diego Suítes — Morada do Acampamento, Governador Valadares/MG. Flat totalmente mobiliado e equipado, 42,50 m², 1 suíte, sacada, 1 vaga, prédio com elevador, piscina, restaurante e portaria 24h. Condomínio de R$ 2.277. Endereço e visita pessoalmente, mediante agendamento. Gílson Chaves — construtor e corretor de imóveis, CRECI-MG 35.441 — WhatsApp (33) 98851-7855.]]></Observacao>
+<TipoOferta>1</TipoOferta>
+<Fotos>
+<Foto>
+<NomeArquivo>GC019.jpg</NomeArquivo>
+<URLArquivo>https://gilsonchavescorretor.github.io/imoveis/GC019.jpg</URLArquivo>
+<Principal>1</Principal>
+<Alterada>0</Alterada>
+</Foto>
+</Fotos>
+</Imovel>
+<Imovel>
+<Creci>35441</Creci>
+<CodigoCliente>35441</CodigoCliente>
+<CodigoImovel>GC020</CodigoImovel>
+<TipoImovel>Casa</TipoImovel>
+<SubTipoImovel>Casa Padrão</SubTipoImovel>
+<CategoriaImovel>Padrão</CategoriaImovel>
+<Cidade><![CDATA[Governador Valadares]]></Cidade>
+<Bairro><![CDATA[Belvedere]]></Bairro>
+<CEP>35010040</CEP>
+<UF>MG</UF>
+<PrecoVenda>1800000.00</PrecoVenda>
+<PrecoLocacao></PrecoLocacao>
+<PrecoLocacaoTemporada></PrecoLocacaoTemporada>
+<AreaUtil>234.48</AreaUtil>
+<AreaTotal>360</AreaTotal>
+<UnidadeMetrica>M2</UnidadeMetrica>
+<QtdDormitorios>4</QtdDormitorios>
+<QtdSuites>2</QtdSuites>
+<QtdBanheiros>4</QtdBanheiros>
+<Piscina>1</Piscina>
+<Observacao><![CDATA[Casa de alto padrão em lote inteiro no Belvedere — Belvedere, Governador Valadares/MG. 234,48 m² de área construída em lote de 360 m², 2 suítes (1 master) + 2 dormitórios, banheiros sociais e lavabo, área gourmet coberta e piscina com deck de madeira. Endereço e visita pessoalmente, mediante agendamento. Gílson Chaves — construtor e corretor de imóveis, CRECI-MG 35.441 — WhatsApp (33) 98851-7855.]]></Observacao>
+<TipoOferta>1</TipoOferta>
+<Fotos>
+<Foto>
+<NomeArquivo>GC020.jpg</NomeArquivo>
+<URLArquivo>https://gilsonchavescorretor.github.io/imoveis/GC020.jpg</URLArquivo>
+<Principal>1</Principal>
+<Alterada>0</Alterada>
+</Foto>
+</Fotos>
+</Imovel>
+<Imovel>
+<Creci>35441</Creci>
+<CodigoCliente>35441</CodigoCliente>
+<CodigoImovel>GC021</CodigoImovel>
+<TipoImovel>Casa</TipoImovel>
+<SubTipoImovel>Casa Padrão</SubTipoImovel>
+<CategoriaImovel>Padrão</CategoriaImovel>
+<Cidade><![CDATA[Governador Valadares]]></Cidade>
+<Bairro><![CDATA[Grã Duquesa]]></Bairro>
+<CEP>35010040</CEP>
+<UF>MG</UF>
+<PrecoVenda>1980000.00</PrecoVenda>
+<PrecoLocacao></PrecoLocacao>
+<PrecoLocacaoTemporada></PrecoLocacaoTemporada>
+<AreaUtil>244</AreaUtil>
+<AreaTotal>300</AreaTotal>
+<UnidadeMetrica>M2</UnidadeMetrica>
+<QtdDormitorios>3</QtdDormitorios>
+<QtdSuites>2</QtdSuites>
+<QtdBanheiros>3</QtdBanheiros>
+<QtdVagas>4</QtdVagas>
+<Piscina>1</Piscina>
+<Observacao><![CDATA[Casa de alto padrão em lote inteiro na Grã Duquesa — Grã Duquesa, Governador Valadares/MG. 244 m² de área construída em lote de 300 m², pele de vidro na fachada, 2 suítes master + 1 dormitório, banheiro social e lavabos, área gourmet coberta, piscina e garagem coberta para 4 carros. Endereço e visita pessoalmente, mediante agendamento. Gílson Chaves — construtor e corretor de imóveis, CRECI-MG 35.441 — WhatsApp (33) 98851-7855.]]></Observacao>
+<TipoOferta>1</TipoOferta>
+<Fotos>
+<Foto>
+<NomeArquivo>GC021.jpg</NomeArquivo>
+<URLArquivo>https://gilsonchavescorretor.github.io/imoveis/GC021.jpg</URLArquivo>
+<Principal>1</Principal>
+<Alterada>0</Alterada>
+</Foto>
+</Fotos>
+</Imovel>
+<Imovel>
+<Creci>35441</Creci>
+<CodigoCliente>35441</CodigoCliente>
+<CodigoImovel>GC022</CodigoImovel>
+<TipoImovel>Casa</TipoImovel>
+<SubTipoImovel>Casa Padrão</SubTipoImovel>
+<CategoriaImovel>Padrão</CategoriaImovel>
+<Cidade><![CDATA[Governador Valadares]]></Cidade>
+<Bairro><![CDATA[Morada do Vale]]></Bairro>
+<CEP>35010040</CEP>
+<UF>MG</UF>
+<PrecoVenda>920000.00</PrecoVenda>
+<PrecoLocacao></PrecoLocacao>
+<PrecoLocacaoTemporada></PrecoLocacaoTemporada>
+<AreaUtil>180</AreaUtil>
+<UnidadeMetrica>M2</UnidadeMetrica>
+<QtdDormitorios>3</QtdDormitorios>
+<QtdSuites>1</QtdSuites>
+<QtdBanheiros>2</QtdBanheiros>
+<Observacao><![CDATA[Casa de alto padrão no Morada do Vale — Morada do Vale, Governador Valadares/MG. 180 m² de área construída, 1 suíte com sacada + 2 dormitórios, banheiro social e lavabos, área gourmet coberta e garagem subterrânea. Endereço e visita pessoalmente, mediante agendamento. Gílson Chaves — construtor e corretor de imóveis, CRECI-MG 35.441 — WhatsApp (33) 98851-7855.]]></Observacao>
+<TipoOferta>1</TipoOferta>
+<Fotos>
+<Foto>
+<NomeArquivo>GC022.jpg</NomeArquivo>
+<URLArquivo>https://gilsonchavescorretor.github.io/imoveis/GC022.jpg</URLArquivo>
+<Principal>1</Principal>
+<Alterada>0</Alterada>
+</Foto>
+</Fotos>
+</Imovel>
+<Imovel>
+<Creci>35441</Creci>
+<CodigoCliente>35441</CodigoCliente>
+<CodigoImovel>GC023</CodigoImovel>
+<TipoImovel>Apartamento</TipoImovel>
+<SubTipoImovel>Apartamento Padrão</SubTipoImovel>
+<CategoriaImovel>Padrão</CategoriaImovel>
+<Cidade><![CDATA[Governador Valadares]]></Cidade>
+<Bairro><![CDATA[Vale Verde]]></Bairro>
+<CEP>35010040</CEP>
+<UF>MG</UF>
+<PrecoVenda>300000.00</PrecoVenda>
+<PrecoLocacao></PrecoLocacao>
+<PrecoLocacaoTemporada></PrecoLocacaoTemporada>
+<PrecoCondominio>230.00</PrecoCondominio>
+<AreaUtil>49</AreaUtil>
+<UnidadeMetrica>M2</UnidadeMetrica>
+<QtdDormitorios>2</QtdDormitorios>
+<QtdBanheiros>1</QtdBanheiros>
+<QtdVagas>1</QtdVagas>
+<Piscina>1</Piscina>
+<Observacao><![CDATA[Apartamentos novos com elevador e piscina no Vale Verde — Vale Verde, Governador Valadares/MG. Apartamentos novos a partir de R$ 300.000, unidades de 49 m² e 67 m², 2 dormitórios, varanda gourmet, banheiro social, 1 vaga, elevador, piscina e área gourmet coberta. Condomínio de R$ 230 com água inclusa. Aceita financiamento bancário e possibilidade de parcelamento direto com o proprietário mediante análise. Endereço e visita pessoalmente, mediante agendamento. Gílson Chaves — construtor e corretor de imóveis, CRECI-MG 35.441 — WhatsApp (33) 98851-7855.]]></Observacao>
+<TipoOferta>1</TipoOferta>
+<Fotos>
+<Foto>
+<NomeArquivo>GC023.jpg</NomeArquivo>
+<URLArquivo>https://gilsonchavescorretor.github.io/imoveis/GC023.jpg</URLArquivo>
+<Principal>1</Principal>
+<Alterada>0</Alterada>
+</Foto>
+</Fotos>
+</Imovel>
+<Imovel>
+<Creci>35441</Creci>
+<CodigoCliente>35441</CodigoCliente>
+<CodigoImovel>GC024</CodigoImovel>
+<TipoImovel>Casa</TipoImovel>
+<SubTipoImovel>Casa Padrão</SubTipoImovel>
+<CategoriaImovel>Padrão</CategoriaImovel>
+<Cidade><![CDATA[Governador Valadares]]></Cidade>
+<Bairro><![CDATA[Morada do Vale]]></Bairro>
+<CEP>35010040</CEP>
+<UF>MG</UF>
+<PrecoVenda>850000.00</PrecoVenda>
+<PrecoLocacao></PrecoLocacao>
+<PrecoLocacaoTemporada></PrecoLocacaoTemporada>
+<AreaUtil>149</AreaUtil>
+<AreaTotal>201</AreaTotal>
+<UnidadeMetrica>M2</UnidadeMetrica>
+<QtdDormitorios>4</QtdDormitorios>
+<QtdSuites>2</QtdSuites>
+<QtdBanheiros>3</QtdBanheiros>
+<QtdVagas>3</QtdVagas>
+<Observacao><![CDATA[Casa no Morada do Vale — Morada do Vale, Governador Valadares/MG. 149 m² de área construída em lote de 201 m², 2 dormitórios no térreo + 2 suítes no piso superior (1 master com sacada), banheiro social, área gourmet coberta e garagem para três carros. Endereço e visita pessoalmente, mediante agendamento. Gílson Chaves — construtor e corretor de imóveis, CRECI-MG 35.441 — WhatsApp (33) 98851-7855.]]></Observacao>
+<TipoOferta>1</TipoOferta>
+<Fotos>
+<Foto>
+<NomeArquivo>GC024.jpg</NomeArquivo>
+<URLArquivo>https://gilsonchavescorretor.github.io/imoveis/GC024.jpg</URLArquivo>
+<Principal>1</Principal>
+<Alterada>0</Alterada>
+</Foto>
+</Fotos>
+</Imovel>
+<Imovel>
+<Creci>35441</Creci>
+<CodigoCliente>35441</CodigoCliente>
+<CodigoImovel>GC025</CodigoImovel>
+<TipoImovel>Rural</TipoImovel>
+<SubTipoImovel>Chácara</SubTipoImovel>
+<CategoriaImovel>Padrão</CategoriaImovel>
+<Cidade><![CDATA[Alpercata]]></Cidade>
+<Bairro><![CDATA[Zona Rural]]></Bairro>
+<UF>MG</UF>
+<PrecoVenda>1600000.00</PrecoVenda>
+<PrecoLocacao></PrecoLocacao>
+<PrecoLocacaoTemporada></PrecoLocacaoTemporada>
+<AreaUtil>300</AreaUtil>
+<AreaTotal>20000</AreaTotal>
+<UnidadeMetrica>M2</UnidadeMetrica>
+<QtdDormitorios>4</QtdDormitorios>
+<QtdSuites>2</QtdSuites>
+<QtdBanheiros>3</QtdBanheiros>
+<Piscina>1</Piscina>
+<Mobiliado>1</Mobiliado>
+<Observacao><![CDATA[Chácara de porteira fechada em Alpercata — Zona Rural, Alpercata/MG. Chácara de porteira fechada em Alpercata/MG, área total de 20.000 m² escriturada e registrada, casa térrea de cerca de 300 m², 2 suítes + 2 dormitórios, banheiro social, varanda 360° e piscina com hidro, cascata, iluminação e aquecimento. Endereço e visita pessoalmente, mediante agendamento. Gílson Chaves — construtor e corretor de imóveis, CRECI-MG 35.441 — WhatsApp (33) 98851-7855.]]></Observacao>
+<TipoOferta>1</TipoOferta>
+<Fotos>
+<Foto>
+<NomeArquivo>GC025.jpg</NomeArquivo>
+<URLArquivo>https://gilsonchavescorretor.github.io/imoveis/GC025.jpg</URLArquivo>
+<Principal>1</Principal>
+<Alterada>0</Alterada>
+</Foto>
+</Fotos>
+</Imovel>
+<Imovel>
+<Creci>35441</Creci>
+<CodigoCliente>35441</CodigoCliente>
+<CodigoImovel>GC026</CodigoImovel>
+<TipoImovel>Casa</TipoImovel>
+<SubTipoImovel>Casa Padrão</SubTipoImovel>
+<CategoriaImovel>Padrão</CategoriaImovel>
+<Cidade><![CDATA[Governador Valadares]]></Cidade>
+<Bairro><![CDATA[Grã Duquesa]]></Bairro>
+<CEP>35010040</CEP>
+<UF>MG</UF>
+<PrecoVenda>1350000.00</PrecoVenda>
+<PrecoLocacao></PrecoLocacao>
+<PrecoLocacaoTemporada></PrecoLocacaoTemporada>
+<AreaUtil>300</AreaUtil>
+<AreaTotal>200</AreaTotal>
+<UnidadeMetrica>M2</UnidadeMetrica>
+<QtdDormitorios>3</QtdDormitorios>
+<QtdSuites>1</QtdSuites>
+<QtdBanheiros>3</QtdBanheiros>
+<QtdVagas>2</QtdVagas>
+<Observacao><![CDATA[Casa de alto padrão na Grã Duquesa — Grã Duquesa, Governador Valadares/MG. Cerca de 300 m² de área construída em lote de 200 m², 1 suíte master + 2 dormitórios, home office, banheiros sociais, área gourmet coberta e garagem coberta para dois veículos. Endereço e visita pessoalmente, mediante agendamento. Gílson Chaves — construtor e corretor de imóveis, CRECI-MG 35.441 — WhatsApp (33) 98851-7855.]]></Observacao>
+<TipoOferta>1</TipoOferta>
+<Fotos>
+<Foto>
+<NomeArquivo>GC026.jpg</NomeArquivo>
+<URLArquivo>https://gilsonchavescorretor.github.io/imoveis/GC026.jpg</URLArquivo>
+<Principal>1</Principal>
+<Alterada>0</Alterada>
+</Foto>
+</Fotos>
+</Imovel>
+<Imovel>
+<Creci>35441</Creci>
+<CodigoCliente>35441</CodigoCliente>
+<CodigoImovel>GC027</CodigoImovel>
+<TipoImovel>Casa</TipoImovel>
+<SubTipoImovel>Casa Padrão</SubTipoImovel>
+<CategoriaImovel>Padrão</CategoriaImovel>
+<Cidade><![CDATA[Governador Valadares]]></Cidade>
+<Bairro><![CDATA[Morada do Vale]]></Bairro>
+<CEP>35010040</CEP>
+<UF>MG</UF>
+<PrecoVenda>1700000.00</PrecoVenda>
+<PrecoLocacao></PrecoLocacao>
+<PrecoLocacaoTemporada></PrecoLocacaoTemporada>
+<AreaUtil>298.42</AreaUtil>
+<AreaTotal>257.61</AreaTotal>
+<UnidadeMetrica>M2</UnidadeMetrica>
+<QtdDormitorios>3</QtdDormitorios>
+<QtdSuites>1</QtdSuites>
+<QtdBanheiros>2</QtdBanheiros>
+<Observacao><![CDATA[Casa de alto padrão no Morada do Vale — Morada do Vale, Governador Valadares/MG. 298,42 m² de área construída em lote de 257,61 m², 1 suíte master + 2 dormitórios, home office, sala de estar e jantar com sacada, banheiro social e área gourmet coberta. Endereço e visita pessoalmente, mediante agendamento. Gílson Chaves — construtor e corretor de imóveis, CRECI-MG 35.441 — WhatsApp (33) 98851-7855.]]></Observacao>
+<TipoOferta>1</TipoOferta>
+<Fotos>
+<Foto>
+<NomeArquivo>GC027.jpg</NomeArquivo>
+<URLArquivo>https://gilsonchavescorretor.github.io/imoveis/GC027.jpg</URLArquivo>
+<Principal>1</Principal>
+<Alterada>0</Alterada>
+</Foto>
+</Fotos>
+</Imovel>
+<Imovel>
+<Creci>35441</Creci>
+<CodigoCliente>35441</CodigoCliente>
+<CodigoImovel>GC028</CodigoImovel>
+<TipoImovel>Casa</TipoImovel>
+<SubTipoImovel>Casa Padrão</SubTipoImovel>
+<CategoriaImovel>Padrão</CategoriaImovel>
+<Cidade><![CDATA[Governador Valadares]]></Cidade>
+<Bairro><![CDATA[Cidade Nova]]></Bairro>
+<CEP>35010040</CEP>
+<UF>MG</UF>
+<PrecoVenda>950000.00</PrecoVenda>
+<PrecoLocacao></PrecoLocacao>
+<PrecoLocacaoTemporada></PrecoLocacaoTemporada>
+<AreaUtil>180</AreaUtil>
+<UnidadeMetrica>M2</UnidadeMetrica>
+<QtdDormitorios>3</QtdDormitorios>
+<QtdSuites>1</QtdSuites>
+<QtdBanheiros>2</QtdBanheiros>
+<QtdVagas>2</QtdVagas>
+<Observacao><![CDATA[Casa de alto padrão no Cidade Nova — Cidade Nova, Governador Valadares/MG. 180 m² de área construída, 1 suíte master com sacada + 2 dormitórios, sala de estar e jantar integradas com sacada, banheiro social e lavabo e garagem para 2 carros. Endereço e visita pessoalmente, mediante agendamento. Gílson Chaves — construtor e corretor de imóveis, CRECI-MG 35.441 — WhatsApp (33) 98851-7855.]]></Observacao>
+<TipoOferta>1</TipoOferta>
+<Fotos>
+<Foto>
+<NomeArquivo>GC028.jpg</NomeArquivo>
+<URLArquivo>https://gilsonchavescorretor.github.io/imoveis/GC028.jpg</URLArquivo>
+<Principal>1</Principal>
+<Alterada>0</Alterada>
+</Foto>
+</Fotos>
+</Imovel>
+<Imovel>
+<Creci>35441</Creci>
+<CodigoCliente>35441</CodigoCliente>
+<CodigoImovel>GC029</CodigoImovel>
+<TipoImovel>Casa</TipoImovel>
+<SubTipoImovel>Casa Padrão</SubTipoImovel>
+<CategoriaImovel>Térrea</CategoriaImovel>
+<Cidade><![CDATA[Governador Valadares]]></Cidade>
+<Bairro><![CDATA[Grã Duquesa]]></Bairro>
+<CEP>35010040</CEP>
+<UF>MG</UF>
+<PrecoVenda>2250000.00</PrecoVenda>
+<PrecoLocacao></PrecoLocacao>
+<PrecoLocacaoTemporada></PrecoLocacaoTemporada>
+<AreaUtil>210</AreaUtil>
+<AreaTotal>300</AreaTotal>
+<UnidadeMetrica>M2</UnidadeMetrica>
+<QtdDormitorios>3</QtdDormitorios>
+<QtdSuites>3</QtdSuites>
+<QtdBanheiros>4</QtdBanheiros>
+<QtdVagas>2</QtdVagas>
+<Piscina>1</Piscina>
+<Observacao><![CDATA[Casa térrea em lote inteiro com piscina na Grã Duquesa — Grã Duquesa, Governador Valadares/MG. 210 m² de área construída em lote de 300 m², 3 suítes (1 master), lavabo, área gourmet coberta, piscina com hidro e cascata e garagem para 2 carros. Endereço e visita pessoalmente, mediante agendamento. Gílson Chaves — construtor e corretor de imóveis, CRECI-MG 35.441 — WhatsApp (33) 98851-7855.]]></Observacao>
+<TipoOferta>1</TipoOferta>
+<Fotos>
+<Foto>
+<NomeArquivo>GC029.jpg</NomeArquivo>
+<URLArquivo>https://gilsonchavescorretor.github.io/imoveis/GC029.jpg</URLArquivo>
+<Principal>1</Principal>
+<Alterada>0</Alterada>
+</Foto>
+</Fotos>
+</Imovel>
+<Imovel>
+<Creci>35441</Creci>
+<CodigoCliente>35441</CodigoCliente>
+<CodigoImovel>GC030</CodigoImovel>
+<TipoImovel>Casa</TipoImovel>
+<SubTipoImovel>Casa Padrão</SubTipoImovel>
+<CategoriaImovel>Padrão</CategoriaImovel>
+<Cidade><![CDATA[Governador Valadares]]></Cidade>
+<Bairro><![CDATA[Lagoa Santa]]></Bairro>
+<CEP>35010040</CEP>
+<UF>MG</UF>
+<PrecoVenda>1200000.00</PrecoVenda>
+<PrecoLocacao></PrecoLocacao>
+<PrecoLocacaoTemporada></PrecoLocacaoTemporada>
+<AreaUtil>180</AreaUtil>
+<UnidadeMetrica>M2</UnidadeMetrica>
+<QtdDormitorios>3</QtdDormitorios>
+<QtdSuites>1</QtdSuites>
+<QtdBanheiros>2</QtdBanheiros>
+<QtdVagas>2</QtdVagas>
+<Observacao><![CDATA[Casa de alto padrão na Lagoa Santa — Lagoa Santa, Governador Valadares/MG. Cerca de 180 m² de área construída, 1 suíte + 2 dormitórios, banheiro social e lavabo, área gourmet, planejados na cozinha e nos banheiros e garagem coberta para dois veículos. Endereço e visita pessoalmente, mediante agendamento. Gílson Chaves — construtor e corretor de imóveis, CRECI-MG 35.441 — WhatsApp (33) 98851-7855.]]></Observacao>
+<TipoOferta>1</TipoOferta>
+<Fotos>
+<Foto>
+<NomeArquivo>GC030.jpg</NomeArquivo>
+<URLArquivo>https://gilsonchavescorretor.github.io/imoveis/GC030.jpg</URLArquivo>
+<Principal>1</Principal>
+<Alterada>0</Alterada>
+</Foto>
+</Fotos>
+</Imovel>
+<Imovel>
+<Creci>35441</Creci>
+<CodigoCliente>35441</CodigoCliente>
+<CodigoImovel>GC031</CodigoImovel>
+<TipoImovel>Casa</TipoImovel>
+<SubTipoImovel>Casa Padrão</SubTipoImovel>
+<CategoriaImovel>Padrão</CategoriaImovel>
+<Cidade><![CDATA[Governador Valadares]]></Cidade>
+<Bairro><![CDATA[Morada do Vale]]></Bairro>
+<CEP>35010040</CEP>
+<UF>MG</UF>
+<PrecoVenda>1150000.00</PrecoVenda>
+<PrecoLocacao></PrecoLocacao>
+<PrecoLocacaoTemporada></PrecoLocacaoTemporada>
+<AreaUtil>280.08</AreaUtil>
+<AreaTotal>186.94</AreaTotal>
+<UnidadeMetrica>M2</UnidadeMetrica>
+<QtdDormitorios>5</QtdDormitorios>
+<QtdSuites>2</QtdSuites>
+<QtdBanheiros>4</QtdBanheiros>
+<QtdVagas>2</QtdVagas>
+<Observacao><![CDATA[Casa de alto padrão no Morada do Vale — Morada do Vale, Governador Valadares/MG. 280,08 m² de área construída em lote de 186,94 m², 2 suítes + 3 dormitórios, banheiros sociais, sala de TV com sacada, varandas, planejados e garagem coberta para dois veículos. Endereço e visita pessoalmente, mediante agendamento. Gílson Chaves — construtor e corretor de imóveis, CRECI-MG 35.441 — WhatsApp (33) 98851-7855.]]></Observacao>
+<TipoOferta>1</TipoOferta>
+<Fotos>
+<Foto>
+<NomeArquivo>GC031.jpg</NomeArquivo>
+<URLArquivo>https://gilsonchavescorretor.github.io/imoveis/GC031.jpg</URLArquivo>
+<Principal>1</Principal>
+<Alterada>0</Alterada>
+</Foto>
+</Fotos>
+</Imovel>
+<Imovel>
+<Creci>35441</Creci>
+<CodigoCliente>35441</CodigoCliente>
+<CodigoImovel>GC032</CodigoImovel>
+<TipoImovel>Casa</TipoImovel>
+<SubTipoImovel>Casa Padrão</SubTipoImovel>
+<CategoriaImovel>Padrão</CategoriaImovel>
+<Cidade><![CDATA[Governador Valadares]]></Cidade>
+<Bairro><![CDATA[Grã Duquesa]]></Bairro>
+<CEP>35010040</CEP>
+<UF>MG</UF>
+<PrecoVenda>470000.00</PrecoVenda>
+<PrecoLocacao></PrecoLocacao>
+<PrecoLocacaoTemporada></PrecoLocacaoTemporada>
+<AreaUtil>102.23</AreaUtil>
+<UnidadeMetrica>M2</UnidadeMetrica>
+<QtdDormitorios>3</QtdDormitorios>
+<QtdSuites>1</QtdSuites>
+<QtdBanheiros>2</QtdBanheiros>
+<QtdVagas>1</QtdVagas>
+<Observacao><![CDATA[Casa geminada vertical na Grã Duquesa — Grã Duquesa, Governador Valadares/MG. 102,23 m² de área privativa, 1 suíte + 2 dormitórios, banheiro social, garagem e planejados na cozinha e no banheiro social. Endereço e visita pessoalmente, mediante agendamento. Gílson Chaves — construtor e corretor de imóveis, CRECI-MG 35.441 — WhatsApp (33) 98851-7855.]]></Observacao>
+<TipoOferta>1</TipoOferta>
+<Fotos>
+<Foto>
+<NomeArquivo>GC032.jpg</NomeArquivo>
+<URLArquivo>https://gilsonchavescorretor.github.io/imoveis/GC032.jpg</URLArquivo>
+<Principal>1</Principal>
+<Alterada>0</Alterada>
+</Foto>
+</Fotos>
+</Imovel>
+<Imovel>
+<Creci>35441</Creci>
+<CodigoCliente>35441</CodigoCliente>
+<CodigoImovel>GC033</CodigoImovel>
+<TipoImovel>Apartamento</TipoImovel>
+<SubTipoImovel>Apartamento Padrão</SubTipoImovel>
+<CategoriaImovel>Cobertura</CategoriaImovel>
+<Cidade><![CDATA[Governador Valadares]]></Cidade>
+<Bairro><![CDATA[Ilha dos Araújos]]></Bairro>
+<CEP>35010040</CEP>
+<UF>MG</UF>
+<PrecoVenda>1650000.00</PrecoVenda>
+<PrecoLocacao></PrecoLocacao>
+<PrecoLocacaoTemporada></PrecoLocacaoTemporada>
+<PrecoCondominio>60.00</PrecoCondominio>
+<AreaUtil>178.27</AreaUtil>
+<UnidadeMetrica>M2</UnidadeMetrica>
+<QtdDormitorios>4</QtdDormitorios>
+<QtdSuites>2</QtdSuites>
+<QtdBanheiros>4</QtdBanheiros>
+<QtdVagas>2</QtdVagas>
+<Observacao><![CDATA[Cobertura de alto padrão na Ilha dos Araújos — Ilha dos Araújos, Governador Valadares/MG. Cobertura com 178,27 m² de área privativa, 2 suítes + 2 dormitórios, sala de estar e jantar com sacada, banheiros sociais, varanda gourmet, vaga para 2 carros e vista panorâmica para a Ibituruna. Condomínio de R$ 60. Endereço e visita pessoalmente, mediante agendamento. Gílson Chaves — construtor e corretor de imóveis, CRECI-MG 35.441 — WhatsApp (33) 98851-7855.]]></Observacao>
+<TipoOferta>1</TipoOferta>
+<Fotos>
+<Foto>
+<NomeArquivo>GC033.jpg</NomeArquivo>
+<URLArquivo>https://gilsonchavescorretor.github.io/imoveis/GC033.jpg</URLArquivo>
+<Principal>1</Principal>
+<Alterada>0</Alterada>
+</Foto>
+</Fotos>
+</Imovel>
+<Imovel>
+<Creci>35441</Creci>
+<CodigoCliente>35441</CodigoCliente>
+<CodigoImovel>GC034</CodigoImovel>
+<TipoImovel>Apartamento</TipoImovel>
+<SubTipoImovel>Apartamento Padrão</SubTipoImovel>
+<CategoriaImovel>Padrão</CategoriaImovel>
+<Cidade><![CDATA[Governador Valadares]]></Cidade>
+<Bairro><![CDATA[Nossa Senhora das Graças]]></Bairro>
+<CEP>35010040</CEP>
+<UF>MG</UF>
+<PrecoVenda>420000.00</PrecoVenda>
+<PrecoLocacao></PrecoLocacao>
+<PrecoLocacaoTemporada></PrecoLocacaoTemporada>
+<PrecoCondominio>300.00</PrecoCondominio>
+<AreaUtil>69.66</AreaUtil>
+<UnidadeMetrica>M2</UnidadeMetrica>
+<QtdDormitorios>2</QtdDormitorios>
+<QtdSuites>1</QtdSuites>
+<QtdBanheiros>2</QtdBanheiros>
+<QtdVagas>1</QtdVagas>
+<Observacao><![CDATA[Apartamento de alto padrão no Nossa Senhora das Graças — Nossa Senhora das Graças, Governador Valadares/MG. 69,66 m² de área privativa, 1 suíte + 1 dormitório, sala de estar e jantar com sacada, banheiro social, elevador e vaga coberta para um veículo. Condomínio de R$ 300. Endereço e visita pessoalmente, mediante agendamento. Gílson Chaves — construtor e corretor de imóveis, CRECI-MG 35.441 — WhatsApp (33) 98851-7855.]]></Observacao>
+<TipoOferta>1</TipoOferta>
+<Fotos>
+<Foto>
+<NomeArquivo>GC034.jpg</NomeArquivo>
+<URLArquivo>https://gilsonchavescorretor.github.io/imoveis/GC034.jpg</URLArquivo>
+<Principal>1</Principal>
+<Alterada>0</Alterada>
+</Foto>
+</Fotos>
+</Imovel>
+<Imovel>
+<Creci>35441</Creci>
+<CodigoCliente>35441</CodigoCliente>
+<CodigoImovel>GC035</CodigoImovel>
+<TipoImovel>Rural</TipoImovel>
+<SubTipoImovel>Chácara</SubTipoImovel>
+<CategoriaImovel>Padrão</CategoriaImovel>
+<Cidade><![CDATA[Governador Valadares]]></Cidade>
+<Bairro><![CDATA[Santo Antônio do Pontal]]></Bairro>
+<CEP>35010040</CEP>
+<UF>MG</UF>
+<PrecoVenda>1500000.00</PrecoVenda>
+<PrecoLocacao></PrecoLocacao>
+<PrecoLocacaoTemporada></PrecoLocacaoTemporada>
+<AreaUtil>135</AreaUtil>
+<AreaTotal>3171.05</AreaTotal>
+<UnidadeMetrica>M2</UnidadeMetrica>
+<QtdDormitorios>3</QtdDormitorios>
+<QtdSuites>1</QtdSuites>
+<QtdBanheiros>2</QtdBanheiros>
+<QtdVagas>2</QtdVagas>
+<Piscina>1</Piscina>
+<Mobiliado>1</Mobiliado>
+<Observacao><![CDATA[Chácara de porteira fechada em Santo Antônio do Pontal — Santo Antônio do Pontal, Governador Valadares/MG. Chácara de porteira fechada com 3.171,05 m² de área total e casa térrea de 135 m², 1 suíte + 2 dormitórios, banheiro social e lavabo, varanda ampla, área gourmet coberta, piscina e garagem coberta para 2 caminhonetes. Endereço e visita pessoalmente, mediante agendamento. Gílson Chaves — construtor e corretor de imóveis, CRECI-MG 35.441 — WhatsApp (33) 98851-7855.]]></Observacao>
+<TipoOferta>1</TipoOferta>
+<Fotos>
+<Foto>
+<NomeArquivo>GC035.jpg</NomeArquivo>
+<URLArquivo>https://gilsonchavescorretor.github.io/imoveis/GC035.jpg</URLArquivo>
+<Principal>1</Principal>
+<Alterada>0</Alterada>
+</Foto>
+</Fotos>
+</Imovel>
+<Imovel>
+<Creci>35441</Creci>
+<CodigoCliente>35441</CodigoCliente>
+<CodigoImovel>GC036</CodigoImovel>
+<TipoImovel>Casa</TipoImovel>
+<SubTipoImovel>Casa Padrão</SubTipoImovel>
+<CategoriaImovel>Padrão</CategoriaImovel>
+<Cidade><![CDATA[Porto Seguro]]></Cidade>
+<Bairro><![CDATA[Arraial d'Ajuda]]></Bairro>
+<UF>BA</UF>
+<PrecoVenda>1080000.00</PrecoVenda>
+<PrecoLocacao></PrecoLocacao>
+<PrecoLocacaoTemporada></PrecoLocacaoTemporada>
+<PrecoCondominio>840.64</PrecoCondominio>
+<AreaUtil>100</AreaUtil>
+<UnidadeMetrica>M2</UnidadeMetrica>
+<QtdDormitorios>2</QtdDormitorios>
+<QtdSuites>2</QtdSuites>
+<QtdBanheiros>2</QtdBanheiros>
+<QtdVagas>1</QtdVagas>
+<Piscina>1</Piscina>
+<Mobiliado>1</Mobiliado>
+<Observacao><![CDATA[Casa de porteira fechada no Condomínio Monte Gileade, Arraial d'Ajuda — Arraial d'Ajuda, Porto Seguro/BA. Casa moderna de 100 m² no Condomínio Monte Gileade, Arraial d'Ajuda, Porto Seguro/BA, de porteira fechada, 2 suítes amplas, sala de estar e jantar, cozinha, área gourmet privativa, piscina linear, jardim e vaga para um veículo. Condomínio de R$ 840,64. Endereço e visita pessoalmente, mediante agendamento. Gílson Chaves — construtor e corretor de imóveis, CRECI-MG 35.441 — WhatsApp (33) 98851-7855.]]></Observacao>
+<TipoOferta>1</TipoOferta>
+<Fotos>
+<Foto>
+<NomeArquivo>GC036.jpg</NomeArquivo>
+<URLArquivo>https://gilsonchavescorretor.github.io/imoveis/GC036.jpg</URLArquivo>
+<Principal>1</Principal>
+<Alterada>0</Alterada>
+</Foto>
+</Fotos>
+</Imovel>
+<Imovel>
+<Creci>35441</Creci>
+<CodigoCliente>35441</CodigoCliente>
+<CodigoImovel>GC037</CodigoImovel>
+<TipoImovel>Casa</TipoImovel>
+<SubTipoImovel>Casa Padrão</SubTipoImovel>
+<CategoriaImovel>Padrão</CategoriaImovel>
+<Cidade><![CDATA[Porto Seguro]]></Cidade>
+<Bairro><![CDATA[Arraial d'Ajuda]]></Bairro>
+<UF>BA</UF>
+<PrecoVenda>680000.00</PrecoVenda>
+<PrecoLocacao></PrecoLocacao>
+<PrecoLocacaoTemporada></PrecoLocacaoTemporada>
+<PrecoCondominio>600.00</PrecoCondominio>
+<UnidadeMetrica>M2</UnidadeMetrica>
+<Piscina>1</Piscina>
+<Mobiliado>1</Mobiliado>
+<Observacao><![CDATA[Casa de porteira fechada no Condomínio Monte das Oliveiras, Arraial d'Ajuda — Arraial d'Ajuda, Porto Seguro/BA. Casa moderna, mobiliada e equipada, de porteira fechada no Condomínio Monte das Oliveiras, Arraial d'Ajuda, Porto Seguro/BA, com estrutura de resort: piscina, sauna, academia, área gourmet, paisagismo e segurança 24h. Condomínio de R$ 600. Endereço e visita pessoalmente, mediante agendamento. Gílson Chaves — construtor e corretor de imóveis, CRECI-MG 35.441 — WhatsApp (33) 98851-7855.]]></Observacao>
+<TipoOferta>1</TipoOferta>
+<Fotos>
+<Foto>
+<NomeArquivo>GC037.jpg</NomeArquivo>
+<URLArquivo>https://gilsonchavescorretor.github.io/imoveis/GC037.jpg</URLArquivo>
+<Principal>1</Principal>
+<Alterada>0</Alterada>
+</Foto>
+</Fotos>
+</Imovel>
+<Imovel>
+<Creci>35441</Creci>
+<CodigoCliente>35441</CodigoCliente>
+<CodigoImovel>GC038</CodigoImovel>
+<TipoImovel>Apartamento</TipoImovel>
+<SubTipoImovel>Apartamento Padrão</SubTipoImovel>
+<CategoriaImovel>Padrão</CategoriaImovel>
+<Cidade><![CDATA[Governador Valadares]]></Cidade>
+<Bairro><![CDATA[Lagoa Santa]]></Bairro>
+<CEP>35010040</CEP>
+<UF>MG</UF>
+<PrecoVenda>1500000.00</PrecoVenda>
+<PrecoLocacao></PrecoLocacao>
+<PrecoLocacaoTemporada></PrecoLocacaoTemporada>
+<PrecoCondominio>580.00</PrecoCondominio>
+<AreaUtil>165</AreaUtil>
+<UnidadeMetrica>M2</UnidadeMetrica>
+<QtdDormitorios>3</QtdDormitorios>
+<QtdSuites>3</QtdSuites>
+<Observacao><![CDATA[Apartamento no Residencial Lagunna Master, Lagoa Santa — Lagoa Santa, Governador Valadares/MG. Apartamento de 165 m² no Residencial Lagunna Master, 3 suítes com ar condicionado, boxes e chuveiros nos banheiros e portaria automatizada 24h. Condomínio de R$ 580. Endereço e visita pessoalmente, mediante agendamento. Gílson Chaves — construtor e corretor de imóveis, CRECI-MG 35.441 — WhatsApp (33) 98851-7855.]]></Observacao>
+<TipoOferta>1</TipoOferta>
+<Fotos>
+<Foto>
+<NomeArquivo>GC038.jpg</NomeArquivo>
+<URLArquivo>https://gilsonchavescorretor.github.io/imoveis/GC038.jpg</URLArquivo>
+<Principal>1</Principal>
+<Alterada>0</Alterada>
+</Foto>
+</Fotos>
+</Imovel>
+<Imovel>
+<Creci>35441</Creci>
+<CodigoCliente>35441</CodigoCliente>
+<CodigoImovel>GC039</CodigoImovel>
+<TipoImovel>Prédio</TipoImovel>
+<SubTipoImovel>Prédio Padrão</SubTipoImovel>
+<CategoriaImovel>Padrão</CategoriaImovel>
+<Cidade><![CDATA[Governador Valadares]]></Cidade>
+<Bairro><![CDATA[Centro]]></Bairro>
+<CEP>35010040</CEP>
+<UF>MG</UF>
+<PrecoVenda>4500000.00</PrecoVenda>
+<PrecoLocacao></PrecoLocacao>
+<PrecoLocacaoTemporada></PrecoLocacaoTemporada>
+<AreaUtil>240</AreaUtil>
+<AreaTotal>410</AreaTotal>
+<UnidadeMetrica>M2</UnidadeMetrica>
+<Observacao><![CDATA[Imóvel comercial e residencial no Centro — Centro, Governador Valadares/MG. Imóvel comercial e residencial no Centro, unidade comercial (salão) no pavimento superior com cerca de 240 m² de área privativa para escritório, em lote de 410 m². Endereço e visita pessoalmente, mediante agendamento. Gílson Chaves — construtor e corretor de imóveis, CRECI-MG 35.441 — WhatsApp (33) 98851-7855.]]></Observacao>
+<TipoOferta>1</TipoOferta>
+<Fotos>
+<Foto>
+<NomeArquivo>GC039.jpg</NomeArquivo>
+<URLArquivo>https://gilsonchavescorretor.github.io/imoveis/GC039.jpg</URLArquivo>
+<Principal>1</Principal>
+<Alterada>0</Alterada>
+</Foto>
+</Fotos>
+</Imovel>
+<Imovel>
+<Creci>35441</Creci>
+<CodigoCliente>35441</CodigoCliente>
+<CodigoImovel>GC040</CodigoImovel>
+<TipoImovel>Prédio</TipoImovel>
+<SubTipoImovel>Prédio Padrão</SubTipoImovel>
+<CategoriaImovel>Padrão</CategoriaImovel>
+<Cidade><![CDATA[Governador Valadares]]></Cidade>
+<Bairro><![CDATA[Centro]]></Bairro>
+<CEP>35010040</CEP>
+<UF>MG</UF>
+<PrecoVenda>3500000.00</PrecoVenda>
+<PrecoLocacao></PrecoLocacao>
+<PrecoLocacaoTemporada></PrecoLocacaoTemporada>
+<AreaTotal>416</AreaTotal>
+<UnidadeMetrica>M2</UnidadeMetrica>
+<Observacao><![CDATA[Imóvel comercial no Centro — Centro, Governador Valadares/MG. Imóvel comercial no Centro em lote de 416 m²: galpão de 300 m², loja de 70 m² e dois apartamentos de 60 m² cada. Construção nova. Endereço e visita pessoalmente, mediante agendamento. Gílson Chaves — construtor e corretor de imóveis, CRECI-MG 35.441 — WhatsApp (33) 98851-7855.]]></Observacao>
+<TipoOferta>1</TipoOferta>
+<Fotos>
+<Foto>
+<NomeArquivo>GC040.jpg</NomeArquivo>
+<URLArquivo>https://gilsonchavescorretor.github.io/imoveis/GC040.jpg</URLArquivo>
+<Principal>1</Principal>
+<Alterada>0</Alterada>
+</Foto>
+</Fotos>
+</Imovel>
+<Imovel>
+<Creci>35441</Creci>
+<CodigoCliente>35441</CodigoCliente>
+<CodigoImovel>GC041</CodigoImovel>
+<TipoImovel>Prédio</TipoImovel>
+<SubTipoImovel>Prédio Padrão</SubTipoImovel>
+<CategoriaImovel>Padrão</CategoriaImovel>
+<Cidade><![CDATA[Governador Valadares]]></Cidade>
+<Bairro><![CDATA[Centro]]></Bairro>
+<CEP>35010040</CEP>
+<UF>MG</UF>
+<PrecoVenda>3600000.00</PrecoVenda>
+<PrecoLocacao></PrecoLocacao>
+<PrecoLocacaoTemporada></PrecoLocacaoTemporada>
+<AreaTotal>360</AreaTotal>
+<UnidadeMetrica>M2</UnidadeMetrica>
+<QtdDormitorios>12</QtdDormitorios>
+<Observacao><![CDATA[Prédio comercial no Centro com 12 apartamentos — Centro, Governador Valadares/MG. Prédio comercial no Centro com 12 apartamentos de um quarto e garagens, em lote de 360 m². Endereço e visita pessoalmente, mediante agendamento. Gílson Chaves — construtor e corretor de imóveis, CRECI-MG 35.441 — WhatsApp (33) 98851-7855.]]></Observacao>
+<TipoOferta>1</TipoOferta>
+<Fotos>
+<Foto>
+<NomeArquivo>GC041.jpg</NomeArquivo>
+<URLArquivo>https://gilsonchavescorretor.github.io/imoveis/GC041.jpg</URLArquivo>
+<Principal>1</Principal>
+<Alterada>0</Alterada>
+</Foto>
+</Fotos>
+</Imovel>
+<Imovel>
+<Creci>35441</Creci>
+<CodigoCliente>35441</CodigoCliente>
+<CodigoImovel>GC042</CodigoImovel>
+<TipoImovel>Rural</TipoImovel>
+<SubTipoImovel>Chácara</SubTipoImovel>
+<CategoriaImovel>Padrão</CategoriaImovel>
+<Cidade><![CDATA[Governador Valadares]]></Cidade>
+<Bairro><![CDATA[Cherokee]]></Bairro>
+<CEP>35010040</CEP>
+<UF>MG</UF>
+<PrecoVenda>1500000.00</PrecoVenda>
+<PrecoLocacao></PrecoLocacao>
+<PrecoLocacaoTemporada></PrecoLocacaoTemporada>
+<AreaUtil>229</AreaUtil>
+<AreaTotal>2031</AreaTotal>
+<UnidadeMetrica>M2</UnidadeMetrica>
+<Mobiliado>1</Mobiliado>
+<Observacao><![CDATA[Chácara de porteira fechada no Cherokee — Cherokee, Governador Valadares/MG. Chácara de porteira fechada no bairro Cherokee, área de 2.031 m² e casa térrea com 229 m² de área construída (total construído de 347,72 m²), móveis planejados e mobília, portão automático, escritura e registro. Endereço e visita pessoalmente, mediante agendamento. Gílson Chaves — construtor e corretor de imóveis, CRECI-MG 35.441 — WhatsApp (33) 98851-7855.]]></Observacao>
+<TipoOferta>1</TipoOferta>
+<Fotos>
+<Foto>
+<NomeArquivo>GC042.jpg</NomeArquivo>
+<URLArquivo>https://gilsonchavescorretor.github.io/imoveis/GC042.jpg</URLArquivo>
+<Principal>1</Principal>
+<Alterada>0</Alterada>
+</Foto>
+</Fotos>
+</Imovel>
+<Imovel>
+<Creci>35441</Creci>
+<CodigoCliente>35441</CodigoCliente>
+<CodigoImovel>GC043</CodigoImovel>
+<TipoImovel>Casa</TipoImovel>
+<SubTipoImovel>Casa Padrão</SubTipoImovel>
+<CategoriaImovel>Padrão</CategoriaImovel>
+<Cidade><![CDATA[Governador Valadares]]></Cidade>
+<Bairro><![CDATA[Grã Duquesa]]></Bairro>
+<CEP>35010040</CEP>
+<UF>MG</UF>
+<PrecoVenda>750000.00</PrecoVenda>
+<PrecoLocacao></PrecoLocacao>
+<PrecoLocacaoTemporada></PrecoLocacaoTemporada>
+<AreaUtil>212</AreaUtil>
+<AreaTotal>150</AreaTotal>
+<UnidadeMetrica>M2</UnidadeMetrica>
+<QtdDormitorios>3</QtdDormitorios>
+<QtdBanheiros>1</QtdBanheiros>
+<QtdVagas>1</QtdVagas>
+<Observacao><![CDATA[Casa com terraço coberto e área gourmet na Grã Duquesa — Grã Duquesa, Governador Valadares/MG. Casa moderna com 212 m² de área construída em lote de 150 m², 3 dormitórios, salas de estar, TV e jantar, cozinha, banheiro social, terraço coberto com área gourmet e vaga para uma caminhonete e várias motos. Endereço e visita pessoalmente, mediante agendamento. Gílson Chaves — construtor e corretor de imóveis, CRECI-MG 35.441 — WhatsApp (33) 98851-7855.]]></Observacao>
+<TipoOferta>1</TipoOferta>
+</Imovel>
+<Imovel>
+<Creci>35441</Creci>
+<CodigoCliente>35441</CodigoCliente>
+<CodigoImovel>GC044</CodigoImovel>
+<TipoImovel>Rural</TipoImovel>
+<SubTipoImovel>Chácara</SubTipoImovel>
+<CategoriaImovel>Padrão</CategoriaImovel>
+<Cidade><![CDATA[Governador Valadares]]></Cidade>
+<Bairro><![CDATA[Santo Antônio do Pontal]]></Bairro>
+<CEP>35010040</CEP>
+<UF>MG</UF>
+<PrecoVenda>1650000.00</PrecoVenda>
+<PrecoLocacao></PrecoLocacao>
+<PrecoLocacaoTemporada></PrecoLocacaoTemporada>
+<AreaUtil>384</AreaUtil>
+<AreaTotal>1860</AreaTotal>
+<UnidadeMetrica>M2</UnidadeMetrica>
+<Piscina>1</Piscina>
+<Mobiliado>1</Mobiliado>
+<Observacao><![CDATA[Chácara de porteira fechada em Santo Antônio do Pontal — Santo Antônio do Pontal, Governador Valadares/MG. Chácara de porteira fechada com 1.860 m² e casa térrea de 384 m², móveis planejados e mobília, piscina com hidro, cascata e iluminação e portões automatizados. Endereço e visita pessoalmente, mediante agendamento. Gílson Chaves — construtor e corretor de imóveis, CRECI-MG 35.441 — WhatsApp (33) 98851-7855.]]></Observacao>
+<TipoOferta>1</TipoOferta>
+<Fotos>
+<Foto>
+<NomeArquivo>GC044.jpg</NomeArquivo>
+<URLArquivo>https://gilsonchavescorretor.github.io/imoveis/GC044.jpg</URLArquivo>
+<Principal>1</Principal>
+<Alterada>0</Alterada>
+</Foto>
+</Fotos>
+</Imovel>
+<Imovel>
+<Creci>35441</Creci>
+<CodigoCliente>35441</CodigoCliente>
+<CodigoImovel>GC045</CodigoImovel>
+<TipoImovel>Apartamento</TipoImovel>
+<SubTipoImovel>Apartamento Padrão</SubTipoImovel>
+<CategoriaImovel>Padrão</CategoriaImovel>
+<Cidade><![CDATA[Governador Valadares]]></Cidade>
+<Bairro><![CDATA[Morada do Vale]]></Bairro>
+<CEP>35010040</CEP>
+<UF>MG</UF>
+<PrecoVenda>350000.00</PrecoVenda>
+<PrecoLocacao></PrecoLocacao>
+<PrecoLocacaoTemporada></PrecoLocacaoTemporada>
+<AreaUtil>56</AreaUtil>
+<UnidadeMetrica>M2</UnidadeMetrica>
+<QtdDormitorios>3</QtdDormitorios>
+<QtdSuites>1</QtdSuites>
+<QtdBanheiros>2</QtdBanheiros>
+<QtdVagas>1</QtdVagas>
+<Observacao><![CDATA[Apartamentos novos no Morada do Vale — Morada do Vale, Governador Valadares/MG. Apartamentos novos a partir de R$ 350.000, com dois ou três quartos (plantas de 56 m², 80 m² e 93 m²), suíte, sala de estar e jantar com sacada, cozinha, banheiro social e vaga coberta para um veículo. Endereço e visita pessoalmente, mediante agendamento. Gílson Chaves — construtor e corretor de imóveis, CRECI-MG 35.441 — WhatsApp (33) 98851-7855.]]></Observacao>
+<TipoOferta>1</TipoOferta>
+<Fotos>
+<Foto>
+<NomeArquivo>GC045.jpg</NomeArquivo>
+<URLArquivo>https://gilsonchavescorretor.github.io/imoveis/GC045.jpg</URLArquivo>
+<Principal>1</Principal>
+<Alterada>0</Alterada>
+</Foto>
+</Fotos>
+</Imovel>
+<Imovel>
+<Creci>35441</Creci>
+<CodigoCliente>35441</CodigoCliente>
+<CodigoImovel>GC046</CodigoImovel>
+<TipoImovel>Rural</TipoImovel>
+<SubTipoImovel>Chácara</SubTipoImovel>
+<CategoriaImovel>Padrão</CategoriaImovel>
+<Cidade><![CDATA[Governador Valadares]]></Cidade>
+<Bairro><![CDATA[Santo Antônio do Pontal]]></Bairro>
+<CEP>35010040</CEP>
+<UF>MG</UF>
+<PrecoVenda>1500000.00</PrecoVenda>
+<PrecoLocacao></PrecoLocacao>
+<PrecoLocacaoTemporada></PrecoLocacaoTemporada>
+<AreaUtil>160</AreaUtil>
+<AreaTotal>2989</AreaTotal>
+<UnidadeMetrica>M2</UnidadeMetrica>
+<QtdBanheiros>1</QtdBanheiros>
+<Piscina>1</Piscina>
+<Mobiliado>1</Mobiliado>
+<Observacao><![CDATA[Chácara de porteira fechada em Santo Antônio do Pontal — Santo Antônio do Pontal, Governador Valadares/MG. Chácara de porteira fechada com 2.989 m² e casa térrea de 160 m², área gourmet com ilha, fogão a lenha, churrasqueira, forno e banheiro social, piscina com hidro, iluminação e ducha cascata e portões automatizados. Endereço e visita pessoalmente, mediante agendamento. Gílson Chaves — construtor e corretor de imóveis, CRECI-MG 35.441 — WhatsApp (33) 98851-7855.]]></Observacao>
+<TipoOferta>1</TipoOferta>
+<Fotos>
+<Foto>
+<NomeArquivo>GC046.jpg</NomeArquivo>
+<URLArquivo>https://gilsonchavescorretor.github.io/imoveis/GC046.jpg</URLArquivo>
+<Principal>1</Principal>
+<Alterada>0</Alterada>
+</Foto>
+</Fotos>
+</Imovel>
+<Imovel>
+<Creci>35441</Creci>
+<CodigoCliente>35441</CodigoCliente>
+<CodigoImovel>GC047</CodigoImovel>
+<TipoImovel>Casa</TipoImovel>
+<SubTipoImovel>Casa Padrão</SubTipoImovel>
+<CategoriaImovel>Duplex</CategoriaImovel>
+<Cidade><![CDATA[Governador Valadares]]></Cidade>
+<Bairro><![CDATA[Belvedere]]></Bairro>
+<CEP>35010040</CEP>
+<UF>MG</UF>
+<PrecoVenda>1100000.00</PrecoVenda>
+<PrecoLocacao></PrecoLocacao>
+<PrecoLocacaoTemporada></PrecoLocacaoTemporada>
+<AreaUtil>154.80</AreaUtil>
+<UnidadeMetrica>M2</UnidadeMetrica>
+<Observacao><![CDATA[Casa duplex de alto padrão no Belvedere — Belvedere, Governador Valadares/MG. Casa duplex moderna de alto padrão com 154,80 m² de área construída. Endereço e visita pessoalmente, mediante agendamento. Gílson Chaves — construtor e corretor de imóveis, CRECI-MG 35.441 — WhatsApp (33) 98851-7855.]]></Observacao>
+<TipoOferta>1</TipoOferta>
+<Fotos>
+<Foto>
+<NomeArquivo>GC047.jpg</NomeArquivo>
+<URLArquivo>https://gilsonchavescorretor.github.io/imoveis/GC047.jpg</URLArquivo>
+<Principal>1</Principal>
+<Alterada>0</Alterada>
+</Foto>
+</Fotos>
+</Imovel>
+<Imovel>
+<Creci>35441</Creci>
+<CodigoCliente>35441</CodigoCliente>
+<CodigoImovel>GC048</CodigoImovel>
+<TipoImovel>Casa</TipoImovel>
+<SubTipoImovel>Casa Padrão</SubTipoImovel>
+<CategoriaImovel>Duplex</CategoriaImovel>
+<Cidade><![CDATA[Governador Valadares]]></Cidade>
+<Bairro><![CDATA[Alto Esplanada]]></Bairro>
+<CEP>35010040</CEP>
+<UF>MG</UF>
+<PrecoVenda>1800000.00</PrecoVenda>
+<PrecoLocacao></PrecoLocacao>
+<PrecoLocacaoTemporada></PrecoLocacaoTemporada>
+<AreaUtil>217.64</AreaUtil>
+<AreaTotal>353.15</AreaTotal>
+<UnidadeMetrica>M2</UnidadeMetrica>
+<Observacao><![CDATA[Casa duplex de alto padrão no Alto Esplanada — Alto Esplanada, Governador Valadares/MG. Casa duplex moderna de alto padrão com 217,64 m² de área construída em lote de 353,15 m². Endereço e visita pessoalmente, mediante agendamento. Gílson Chaves — construtor e corretor de imóveis, CRECI-MG 35.441 — WhatsApp (33) 98851-7855.]]></Observacao>
+<TipoOferta>1</TipoOferta>
+<Fotos>
+<Foto>
+<NomeArquivo>GC048.jpg</NomeArquivo>
+<URLArquivo>https://gilsonchavescorretor.github.io/imoveis/GC048.jpg</URLArquivo>
+<Principal>1</Principal>
+<Alterada>0</Alterada>
+</Foto>
+</Fotos>
+</Imovel>
+<Imovel>
+<Creci>35441</Creci>
+<CodigoCliente>35441</CodigoCliente>
+<CodigoImovel>GC049</CodigoImovel>
+<TipoImovel>Apartamento</TipoImovel>
+<SubTipoImovel>Apartamento Padrão</SubTipoImovel>
+<CategoriaImovel>Padrão</CategoriaImovel>
+<Cidade><![CDATA[Governador Valadares]]></Cidade>
+<Bairro><![CDATA[Alto Esplanada]]></Bairro>
+<CEP>35010040</CEP>
+<UF>MG</UF>
+<PrecoVenda>431401.78</PrecoVenda>
+<PrecoLocacao></PrecoLocacao>
+<PrecoLocacaoTemporada></PrecoLocacaoTemporada>
+<AreaUtil>49.76</AreaUtil>
+<UnidadeMetrica>M2</UnidadeMetrica>
+<QtdDormitorios>2</QtdDormitorios>
+<QtdBanheiros>1</QtdBanheiros>
+<QtdVagas>1</QtdVagas>
+<Observacao><![CDATA[Apartamentos no Residencial Alfa, Alto Esplanada — Alto Esplanada, Governador Valadares/MG. Residencial Alfa, empreendimento de uso misto com 7 andares e 20 apartamentos, área de lazer, área gourmet, salão de festas, portaria e elevador. Unidades a partir de R$ 431.401,78, 2 quartos e vaga privativa. Obra em andamento, previsão de entrega em setembro de 2027. Endereço e visita pessoalmente, mediante agendamento. Gílson Chaves — construtor e corretor de imóveis, CRECI-MG 35.441 — WhatsApp (33) 98851-7855.]]></Observacao>
+<TipoOferta>1</TipoOferta>
+<Fotos>
+<Foto>
+<NomeArquivo>GC049.jpg</NomeArquivo>
+<URLArquivo>https://gilsonchavescorretor.github.io/imoveis/GC049.jpg</URLArquivo>
+<Principal>1</Principal>
+<Alterada>0</Alterada>
+</Foto>
+</Fotos>
+</Imovel>
+<Imovel>
+<Creci>35441</Creci>
+<CodigoCliente>35441</CodigoCliente>
+<CodigoImovel>GC050</CodigoImovel>
+<TipoImovel>Casa</TipoImovel>
+<SubTipoImovel>Casa Padrão</SubTipoImovel>
+<CategoriaImovel>Padrão</CategoriaImovel>
+<Cidade><![CDATA[Governador Valadares]]></Cidade>
+<Bairro><![CDATA[Lagoa Santa]]></Bairro>
+<CEP>35010040</CEP>
+<UF>MG</UF>
+<PrecoVenda>1960000.00</PrecoVenda>
+<PrecoLocacao></PrecoLocacao>
+<PrecoLocacaoTemporada></PrecoLocacaoTemporada>
+<AreaUtil>249.64</AreaUtil>
+<UnidadeMetrica>M2</UnidadeMetrica>
+<QtdDormitorios>3</QtdDormitorios>
+<QtdSuites>3</QtdSuites>
+<QtdBanheiros>4</QtdBanheiros>
+<Observacao><![CDATA[Casa de alto padrão em lote inteiro na Lagoa Santa — Lagoa Santa, Governador Valadares/MG. 249,64 m² de área construída, 3 suítes (1 master com sacada e 2 com vista para a Lagoa Santa e o Pico da Ibituruna), sala de jantar com sacada, lavabo, home office e área gourmet coberta. Endereço e visita pessoalmente, mediante agendamento. Gílson Chaves — construtor e corretor de imóveis, CRECI-MG 35.441 — WhatsApp (33) 98851-7855.]]></Observacao>
+<TipoOferta>1</TipoOferta>
+<Fotos>
+<Foto>
+<NomeArquivo>GC050.jpg</NomeArquivo>
+<URLArquivo>https://gilsonchavescorretor.github.io/imoveis/GC050.jpg</URLArquivo>
+<Principal>1</Principal>
+<Alterada>0</Alterada>
+</Foto>
+</Fotos>
+</Imovel>
+<Imovel>
+<Creci>35441</Creci>
+<CodigoCliente>35441</CodigoCliente>
+<CodigoImovel>GC051</CodigoImovel>
+<TipoImovel>Casa</TipoImovel>
+<SubTipoImovel>Casa Padrão</SubTipoImovel>
+<CategoriaImovel>Padrão</CategoriaImovel>
+<Cidade><![CDATA[Governador Valadares]]></Cidade>
+<Bairro><![CDATA[Grã Duquesa]]></Bairro>
+<CEP>35010040</CEP>
+<UF>MG</UF>
+<PrecoVenda>2800000.00</PrecoVenda>
+<PrecoLocacao></PrecoLocacao>
+<PrecoLocacaoTemporada></PrecoLocacaoTemporada>
+<AreaUtil>283</AreaUtil>
+<AreaTotal>300</AreaTotal>
+<UnidadeMetrica>M2</UnidadeMetrica>
+<Observacao><![CDATA[Casa moderna de alto padrão na Grã Duquesa — Grã Duquesa, Governador Valadares/MG. Casa moderna com 283 m² de área construída em lote de 300 m², pergolado com ripado e iluminação, planejados nos banheiros, cozinha e área gourmet e portão de garagem com motor. Endereço e visita pessoalmente, mediante agendamento. Gílson Chaves — construtor e corretor de imóveis, CRECI-MG 35.441 — WhatsApp (33) 98851-7855.]]></Observacao>
+<TipoOferta>1</TipoOferta>
+<Fotos>
+<Foto>
+<NomeArquivo>GC051.jpg</NomeArquivo>
+<URLArquivo>https://gilsonchavescorretor.github.io/imoveis/GC051.jpg</URLArquivo>
+<Principal>1</Principal>
+<Alterada>0</Alterada>
+</Foto>
+</Fotos>
+</Imovel>
+<Imovel>
+<Creci>35441</Creci>
+<CodigoCliente>35441</CodigoCliente>
+<CodigoImovel>GC052</CodigoImovel>
+<TipoImovel>Casa</TipoImovel>
+<SubTipoImovel>Casa Padrão</SubTipoImovel>
+<CategoriaImovel>Padrão</CategoriaImovel>
+<Cidade><![CDATA[Governador Valadares]]></Cidade>
+<Bairro><![CDATA[Morada do Vale]]></Bairro>
+<CEP>35010040</CEP>
+<UF>MG</UF>
+<PrecoVenda>1700000.00</PrecoVenda>
+<PrecoLocacao></PrecoLocacao>
+<PrecoLocacaoTemporada></PrecoLocacaoTemporada>
+<AreaUtil>145</AreaUtil>
+<AreaTotal>240</AreaTotal>
+<UnidadeMetrica>M2</UnidadeMetrica>
+<Observacao><![CDATA[Casa moderna de alto padrão no Morada do Vale — Morada do Vale, Governador Valadares/MG. Casa moderna com 145 m² de área construída em lote de 240 m². Endereço e visita pessoalmente, mediante agendamento. Gílson Chaves — construtor e corretor de imóveis, CRECI-MG 35.441 — WhatsApp (33) 98851-7855.]]></Observacao>
+<TipoOferta>1</TipoOferta>
+<Fotos>
+<Foto>
+<NomeArquivo>GC052.jpg</NomeArquivo>
+<URLArquivo>https://gilsonchavescorretor.github.io/imoveis/GC052.jpg</URLArquivo>
+<Principal>1</Principal>
+<Alterada>0</Alterada>
+</Foto>
+</Fotos>
+</Imovel>
+<Imovel>
+<Creci>35441</Creci>
+<CodigoCliente>35441</CodigoCliente>
+<CodigoImovel>GC053</CodigoImovel>
+<TipoImovel>Casa</TipoImovel>
+<SubTipoImovel>Casa Padrão</SubTipoImovel>
+<CategoriaImovel>Padrão</CategoriaImovel>
+<Cidade><![CDATA[Governador Valadares]]></Cidade>
+<Bairro><![CDATA[Lourdes]]></Bairro>
+<CEP>35010040</CEP>
+<UF>MG</UF>
+<PrecoVenda>850000.00</PrecoVenda>
+<PrecoLocacao></PrecoLocacao>
+<PrecoLocacaoTemporada></PrecoLocacaoTemporada>
+<AreaUtil>250</AreaUtil>
+<AreaTotal>150</AreaTotal>
+<UnidadeMetrica>M2</UnidadeMetrica>
+<Observacao><![CDATA[Casa no bairro de Lourdes — Lourdes, Governador Valadares/MG. Casa moderna com cerca de 250 m² de área construída em lote de 150 m², com frente para duas ruas. Endereço e visita pessoalmente, mediante agendamento. Gílson Chaves — construtor e corretor de imóveis, CRECI-MG 35.441 — WhatsApp (33) 98851-7855.]]></Observacao>
+<TipoOferta>1</TipoOferta>
+<Fotos>
+<Foto>
+<NomeArquivo>GC053.jpg</NomeArquivo>
+<URLArquivo>https://gilsonchavescorretor.github.io/imoveis/GC053.jpg</URLArquivo>
+<Principal>1</Principal>
+<Alterada>0</Alterada>
+</Foto>
+</Fotos>
+</Imovel>
+<Imovel>
+<Creci>35441</Creci>
+<CodigoCliente>35441</CodigoCliente>
+<CodigoImovel>GC054</CodigoImovel>
+<TipoImovel>Casa</TipoImovel>
+<SubTipoImovel>Casa Padrão</SubTipoImovel>
+<CategoriaImovel>Duplex</CategoriaImovel>
+<Cidade><![CDATA[Governador Valadares]]></Cidade>
+<Bairro><![CDATA[Cidade Nova]]></Bairro>
+<CEP>35010040</CEP>
+<UF>MG</UF>
+<PrecoVenda>750000.00</PrecoVenda>
+<PrecoLocacao></PrecoLocacao>
+<PrecoLocacaoTemporada></PrecoLocacaoTemporada>
+<AreaUtil>160</AreaUtil>
+<UnidadeMetrica>M2</UnidadeMetrica>
+<Piscina>1</Piscina>
+<Observacao><![CDATA[Casa duplex de alto padrão no Cidade Nova — Cidade Nova, Governador Valadares/MG. Casa duplex moderna de alto padrão com 160 m² de área construída, conceito aberto e funcional, piscina e salão de festas. Endereço e visita pessoalmente, mediante agendamento. Gílson Chaves — construtor e corretor de imóveis, CRECI-MG 35.441 — WhatsApp (33) 98851-7855.]]></Observacao>
+<TipoOferta>1</TipoOferta>
+<Fotos>
+<Foto>
+<NomeArquivo>GC054.jpg</NomeArquivo>
+<URLArquivo>https://gilsonchavescorretor.github.io/imoveis/GC054.jpg</URLArquivo>
+<Principal>1</Principal>
+<Alterada>0</Alterada>
+</Foto>
+</Fotos>
+</Imovel>
+<Imovel>
+<Creci>35441</Creci>
+<CodigoCliente>35441</CodigoCliente>
+<CodigoImovel>GC055</CodigoImovel>
+<TipoImovel>Casa</TipoImovel>
+<SubTipoImovel>Casa Padrão</SubTipoImovel>
+<CategoriaImovel>Padrão</CategoriaImovel>
+<Cidade><![CDATA[Governador Valadares]]></Cidade>
+<Bairro><![CDATA[Vila Bretas]]></Bairro>
+<CEP>35010040</CEP>
+<UF>MG</UF>
+<PrecoVenda>1700000.00</PrecoVenda>
+<PrecoLocacao></PrecoLocacao>
+<PrecoLocacaoTemporada></PrecoLocacaoTemporada>
+<AreaUtil>370</AreaUtil>
+<AreaTotal>344</AreaTotal>
+<UnidadeMetrica>M2</UnidadeMetrica>
+<Observacao><![CDATA[Casa moderna na Vila Bretas — Vila Bretas, Governador Valadares/MG. Casa moderna com 370 m² de área privativa em lote de 344 m². Endereço e visita pessoalmente, mediante agendamento. Gílson Chaves — construtor e corretor de imóveis, CRECI-MG 35.441 — WhatsApp (33) 98851-7855.]]></Observacao>
+<TipoOferta>1</TipoOferta>
+<Fotos>
+<Foto>
+<NomeArquivo>GC055.jpg</NomeArquivo>
+<URLArquivo>https://gilsonchavescorretor.github.io/imoveis/GC055.jpg</URLArquivo>
+<Principal>1</Principal>
+<Alterada>0</Alterada>
+</Foto>
+</Fotos>
+</Imovel>
+<Imovel>
+<Creci>35441</Creci>
+<CodigoCliente>35441</CodigoCliente>
+<CodigoImovel>GC056</CodigoImovel>
+<TipoImovel>Casa</TipoImovel>
+<SubTipoImovel>Casa Padrão</SubTipoImovel>
+<CategoriaImovel>Padrão</CategoriaImovel>
+<Cidade><![CDATA[Governador Valadares]]></Cidade>
+<Bairro><![CDATA[Lagoa Santa]]></Bairro>
+<CEP>35010040</CEP>
+<UF>MG</UF>
+<PrecoVenda>1990000.00</PrecoVenda>
+<PrecoLocacao></PrecoLocacao>
+<PrecoLocacaoTemporada></PrecoLocacaoTemporada>
+<AreaUtil>293.22</AreaUtil>
+<AreaTotal>300</AreaTotal>
+<UnidadeMetrica>M2</UnidadeMetrica>
+<Observacao><![CDATA[Casa moderna de alto padrão na Lagoa Santa — Lagoa Santa, Governador Valadares/MG. Casa moderna com 293,22 m² de área construída em lote de 300 m². Endereço e visita pessoalmente, mediante agendamento. Gílson Chaves — construtor e corretor de imóveis, CRECI-MG 35.441 — WhatsApp (33) 98851-7855.]]></Observacao>
+<TipoOferta>1</TipoOferta>
+<Fotos>
+<Foto>
+<NomeArquivo>GC056.jpg</NomeArquivo>
+<URLArquivo>https://gilsonchavescorretor.github.io/imoveis/GC056.jpg</URLArquivo>
+<Principal>1</Principal>
+<Alterada>0</Alterada>
+</Foto>
+</Fotos>
+</Imovel>
+<Imovel>
+<Creci>35441</Creci>
+<CodigoCliente>35441</CodigoCliente>
+<CodigoImovel>GC057</CodigoImovel>
+<TipoImovel>Casa</TipoImovel>
+<SubTipoImovel>Casa Padrão</SubTipoImovel>
+<CategoriaImovel>Padrão</CategoriaImovel>
+<Cidade><![CDATA[Governador Valadares]]></Cidade>
+<Bairro><![CDATA[Grã Duquesa]]></Bairro>
+<CEP>35010040</CEP>
+<UF>MG</UF>
+<PrecoVenda>1980000.00</PrecoVenda>
+<PrecoLocacao></PrecoLocacao>
+<PrecoLocacaoTemporada></PrecoLocacaoTemporada>
+<AreaUtil>145.95</AreaUtil>
+<AreaTotal>750</AreaTotal>
+<UnidadeMetrica>M2</UnidadeMetrica>
+<Observacao><![CDATA[Casa moderna na Grã Duquesa em lote de 750 m² — Grã Duquesa, Governador Valadares/MG. Casa moderna com 145,95 m² de área construída em lote de 750 m², próximo à área central, com opção para construção. Endereço e visita pessoalmente, mediante agendamento. Gílson Chaves — construtor e corretor de imóveis, CRECI-MG 35.441 — WhatsApp (33) 98851-7855.]]></Observacao>
+<TipoOferta>1</TipoOferta>
+<Fotos>
+<Foto>
+<NomeArquivo>GC057.jpg</NomeArquivo>
+<URLArquivo>https://gilsonchavescorretor.github.io/imoveis/GC057.jpg</URLArquivo>
+<Principal>1</Principal>
+<Alterada>0</Alterada>
+</Foto>
+</Fotos>
+</Imovel>
+<Imovel>
+<Creci>35441</Creci>
+<CodigoCliente>35441</CodigoCliente>
+<CodigoImovel>GC058</CodigoImovel>
+<TipoImovel>Rural</TipoImovel>
+<SubTipoImovel>Chácara</SubTipoImovel>
+<CategoriaImovel>Padrão</CategoriaImovel>
+<Cidade><![CDATA[Governador Valadares]]></Cidade>
+<Bairro><![CDATA[Recanto das Flores]]></Bairro>
+<CEP>35010040</CEP>
+<UF>MG</UF>
+<PrecoVenda>650000.00</PrecoVenda>
+<PrecoLocacao></PrecoLocacao>
+<PrecoLocacaoTemporada></PrecoLocacaoTemporada>
+<AreaTotal>6500</AreaTotal>
+<UnidadeMetrica>M2</UnidadeMetrica>
+<Observacao><![CDATA[Chácara escriturada no Recanto das Flores — Recanto das Flores, Governador Valadares/MG. Chácara escriturada no chacreamento Recanto das Flores, com 6.500 m². Aceita troca por imóvel de menor valor ou veículo. Endereço e visita pessoalmente, mediante agendamento. Gílson Chaves — construtor e corretor de imóveis, CRECI-MG 35.441 — WhatsApp (33) 98851-7855.]]></Observacao>
+<TipoOferta>1</TipoOferta>
+<Fotos>
+<Foto>
+<NomeArquivo>GC058.jpg</NomeArquivo>
+<URLArquivo>https://gilsonchavescorretor.github.io/imoveis/GC058.jpg</URLArquivo>
+<Principal>1</Principal>
+<Alterada>0</Alterada>
+</Foto>
+</Fotos>
+</Imovel>
+<Imovel>
+<Creci>35441</Creci>
+<CodigoCliente>35441</CodigoCliente>
+<CodigoImovel>GC059</CodigoImovel>
+<TipoImovel>Apartamento</TipoImovel>
+<SubTipoImovel>Apartamento Padrão</SubTipoImovel>
+<CategoriaImovel>Padrão</CategoriaImovel>
+<Cidade><![CDATA[Governador Valadares]]></Cidade>
+<Bairro><![CDATA[Santos Dumont]]></Bairro>
+<CEP>35010040</CEP>
+<UF>MG</UF>
+<PrecoVenda>469000.00</PrecoVenda>
+<PrecoLocacao></PrecoLocacao>
+<PrecoLocacaoTemporada></PrecoLocacaoTemporada>
+<PrecoCondominio>300.00</PrecoCondominio>
+<AreaUtil>104</AreaUtil>
+<UnidadeMetrica>M2</UnidadeMetrica>
+<QtdSuites>1</QtdSuites>
+<Observacao><![CDATA[Apartamento no primeiro andar no Santos Dumont — Santos Dumont, Governador Valadares/MG. Apartamento de fachada no primeiro andar, 104 m² de área privativa, suíte, planejados na cozinha, área de serviço, banheiros e suíte. Condomínio citado de R$ 300. Endereço e visita pessoalmente, mediante agendamento. Gílson Chaves — construtor e corretor de imóveis, CRECI-MG 35.441 — WhatsApp (33) 98851-7855.]]></Observacao>
+<TipoOferta>1</TipoOferta>
+<Fotos>
+<Foto>
+<NomeArquivo>GC059.jpg</NomeArquivo>
+<URLArquivo>https://gilsonchavescorretor.github.io/imoveis/GC059.jpg</URLArquivo>
+<Principal>1</Principal>
+<Alterada>0</Alterada>
+</Foto>
+</Fotos>
+</Imovel>
+<Imovel>
+<Creci>35441</Creci>
+<CodigoCliente>35441</CodigoCliente>
+<CodigoImovel>GC060</CodigoImovel>
+<TipoImovel>Casa</TipoImovel>
+<SubTipoImovel>Casa Padrão</SubTipoImovel>
+<CategoriaImovel>Térrea</CategoriaImovel>
+<Cidade><![CDATA[Governador Valadares]]></Cidade>
+<Bairro><![CDATA[Maria Eugênia]]></Bairro>
+<CEP>35010040</CEP>
+<UF>MG</UF>
+<PrecoVenda>800000.00</PrecoVenda>
+<PrecoLocacao></PrecoLocacao>
+<PrecoLocacaoTemporada></PrecoLocacaoTemporada>
+<AreaUtil>59.02</AreaUtil>
+<AreaTotal>123.37</AreaTotal>
+<UnidadeMetrica>M2</UnidadeMetrica>
+<QtdDormitorios>2</QtdDormitorios>
+<QtdBanheiros>1</QtdBanheiros>
+<QtdVagas>2</QtdVagas>
+<Observacao><![CDATA[Casa térrea em meio lote no Maria Eugênia — Maria Eugênia, Governador Valadares/MG. Casa térrea em meio lote (não é geminada), 59,02 m² de área construída em lote de 123,37 m², 2 dormitórios, salas de estar e jantar, cozinha, banheiro social, área de serviço coberta e garagem para dois carros. Endereço e visita pessoalmente, mediante agendamento. Gílson Chaves — construtor e corretor de imóveis, CRECI-MG 35.441 — WhatsApp (33) 98851-7855.]]></Observacao>
+<TipoOferta>1</TipoOferta>
+<Fotos>
+<Foto>
+<NomeArquivo>GC060.jpg</NomeArquivo>
+<URLArquivo>https://gilsonchavescorretor.github.io/imoveis/GC060.jpg</URLArquivo>
+<Principal>1</Principal>
+<Alterada>0</Alterada>
+</Foto>
+</Fotos>
+</Imovel>
+<Imovel>
+<Creci>35441</Creci>
+<CodigoCliente>35441</CodigoCliente>
+<CodigoImovel>GC061</CodigoImovel>
+<TipoImovel>Rural</TipoImovel>
+<SubTipoImovel>Chácara</SubTipoImovel>
+<CategoriaImovel>Padrão</CategoriaImovel>
+<Cidade><![CDATA[Governador Valadares]]></Cidade>
+<Bairro><![CDATA[Santo Antônio do Pontal]]></Bairro>
+<CEP>35010040</CEP>
+<UF>MG</UF>
+<PrecoVenda>1000000.00</PrecoVenda>
+<PrecoLocacao></PrecoLocacao>
+<PrecoLocacaoTemporada></PrecoLocacaoTemporada>
+<AreaUtil>303</AreaUtil>
+<AreaTotal>1000</AreaTotal>
+<UnidadeMetrica>M2</UnidadeMetrica>
+<QtdDormitorios>2</QtdDormitorios>
+<QtdBanheiros>2</QtdBanheiros>
+<Piscina>1</Piscina>
+<Observacao><![CDATA[Chácara em Santo Antônio do Pontal — Santo Antônio do Pontal, Governador Valadares/MG. Chácara com 1.000 m² de terreno e 303 m² de área construída, área gourmet com dois banheiros, bancada de granito e ilha, piscina com hidro, cascata e iluminação e dois dormitórios externos para visitas. Aceita troca por imóvel de menor valor. Endereço e visita pessoalmente, mediante agendamento. Gílson Chaves — construtor e corretor de imóveis, CRECI-MG 35.441 — WhatsApp (33) 98851-7855.]]></Observacao>
+<TipoOferta>1</TipoOferta>
+<Fotos>
+<Foto>
+<NomeArquivo>GC061.jpg</NomeArquivo>
+<URLArquivo>https://gilsonchavescorretor.github.io/imoveis/GC061.jpg</URLArquivo>
+<Principal>1</Principal>
+<Alterada>0</Alterada>
+</Foto>
+</Fotos>
+</Imovel>
+<Imovel>
+<Creci>35441</Creci>
+<CodigoCliente>35441</CodigoCliente>
+<CodigoImovel>GC062</CodigoImovel>
+<TipoImovel>Apartamento</TipoImovel>
+<SubTipoImovel>Apartamento Padrão</SubTipoImovel>
+<CategoriaImovel>Padrão</CategoriaImovel>
+<Cidade><![CDATA[Governador Valadares]]></Cidade>
+<Bairro><![CDATA[Santos Dumont]]></Bairro>
+<CEP>35010040</CEP>
+<UF>MG</UF>
+<PrecoVenda>230000.00</PrecoVenda>
+<PrecoLocacao></PrecoLocacao>
+<PrecoLocacaoTemporada></PrecoLocacaoTemporada>
+<PrecoCondominio>156.00</PrecoCondominio>
+<AreaUtil>55.51</AreaUtil>
+<UnidadeMetrica>M2</UnidadeMetrica>
+<QtdDormitorios>3</QtdDormitorios>
+<QtdSuites>1</QtdSuites>
+<QtdBanheiros>2</QtdBanheiros>
+<QtdVagas>1</QtdVagas>
+<Observacao><![CDATA[Apartamento no primeiro andar no Santos Dumont — Santos Dumont, Governador Valadares/MG. Apartamento de fachada no primeiro andar, 55,51 m² de área privativa, 1 suíte + 2 dormitórios, salas de estar e jantar, cozinha, área de serviço, banheiro social, uma vaga de garagem e área gourmet para moradores. Condomínio citado de R$ 156. Endereço e visita pessoalmente, mediante agendamento. Gílson Chaves — construtor e corretor de imóveis, CRECI-MG 35.441 — WhatsApp (33) 98851-7855.]]></Observacao>
+<TipoOferta>1</TipoOferta>
+<Fotos>
+<Foto>
+<NomeArquivo>GC062.jpg</NomeArquivo>
+<URLArquivo>https://gilsonchavescorretor.github.io/imoveis/GC062.jpg</URLArquivo>
+<Principal>1</Principal>
+<Alterada>0</Alterada>
+</Foto>
+</Fotos>
+</Imovel>
+<Imovel>
+<Creci>35441</Creci>
+<CodigoCliente>35441</CodigoCliente>
+<CodigoImovel>GC063</CodigoImovel>
+<TipoImovel>Casa</TipoImovel>
+<SubTipoImovel>Casa Padrão</SubTipoImovel>
+<CategoriaImovel>Térrea</CategoriaImovel>
+<Cidade><![CDATA[Governador Valadares]]></Cidade>
+<Bairro><![CDATA[Grã Duquesa]]></Bairro>
+<CEP>35010040</CEP>
+<UF>MG</UF>
+<PrecoVenda>1600000.00</PrecoVenda>
+<PrecoLocacao></PrecoLocacao>
+<PrecoLocacaoTemporada></PrecoLocacaoTemporada>
+<AreaUtil>250</AreaUtil>
+<AreaTotal>300</AreaTotal>
+<UnidadeMetrica>M2</UnidadeMetrica>
+<Observacao><![CDATA[Casa térrea em lote inteiro na Grã Duquesa — Grã Duquesa, Governador Valadares/MG. Casa térrea moderna em lote inteiro, 250 m² de área construída em lote de 300 m², móveis planejados nos banheiros e na cozinha e garagem para vários carros. Endereço e visita pessoalmente, mediante agendamento. Gílson Chaves — construtor e corretor de imóveis, CRECI-MG 35.441 — WhatsApp (33) 98851-7855.]]></Observacao>
+<TipoOferta>1</TipoOferta>
+<Fotos>
+<Foto>
+<NomeArquivo>GC063.jpg</NomeArquivo>
+<URLArquivo>https://gilsonchavescorretor.github.io/imoveis/GC063.jpg</URLArquivo>
+<Principal>1</Principal>
+<Alterada>0</Alterada>
+</Foto>
+</Fotos>
+</Imovel>
+<Imovel>
+<Creci>35441</Creci>
+<CodigoCliente>35441</CodigoCliente>
+<CodigoImovel>GC064</CodigoImovel>
+<TipoImovel>Casa</TipoImovel>
+<SubTipoImovel>Casa Padrão</SubTipoImovel>
+<CategoriaImovel>Padrão</CategoriaImovel>
+<Cidade><![CDATA[Governador Valadares]]></Cidade>
+<Bairro><![CDATA[Grã Duquesa]]></Bairro>
+<CEP>35010040</CEP>
+<UF>MG</UF>
+<PrecoVenda>1700000.00</PrecoVenda>
+<PrecoLocacao></PrecoLocacao>
+<PrecoLocacaoTemporada></PrecoLocacaoTemporada>
+<AreaUtil>396</AreaUtil>
+<AreaTotal>300</AreaTotal>
+<UnidadeMetrica>M2</UnidadeMetrica>
+<Observacao><![CDATA[Casa moderna de alto padrão na Grã Duquesa — Grã Duquesa, Governador Valadares/MG. Casa moderna com 396 m² de área construída em lote de 300 m² e móveis planejados na suíte master, em dormitório, na cozinha e nos banheiros. Endereço e visita pessoalmente, mediante agendamento. Gílson Chaves — construtor e corretor de imóveis, CRECI-MG 35.441 — WhatsApp (33) 98851-7855.]]></Observacao>
+<TipoOferta>1</TipoOferta>
+<Fotos>
+<Foto>
+<NomeArquivo>GC064.jpg</NomeArquivo>
+<URLArquivo>https://gilsonchavescorretor.github.io/imoveis/GC064.jpg</URLArquivo>
+<Principal>1</Principal>
+<Alterada>0</Alterada>
+</Foto>
+</Fotos>
+</Imovel>
+<Imovel>
+<Creci>35441</Creci>
+<CodigoCliente>35441</CodigoCliente>
+<CodigoImovel>GC065</CodigoImovel>
+<TipoImovel>Casa</TipoImovel>
+<SubTipoImovel>Casa Padrão</SubTipoImovel>
+<CategoriaImovel>Duplex</CategoriaImovel>
+<Cidade><![CDATA[Governador Valadares]]></Cidade>
+<Bairro><![CDATA[Cidade Nova]]></Bairro>
+<CEP>35010040</CEP>
+<UF>MG</UF>
+<PrecoVenda>895000.00</PrecoVenda>
+<PrecoLocacao></PrecoLocacao>
+<PrecoLocacaoTemporada></PrecoLocacaoTemporada>
+<AreaUtil>160</AreaUtil>
+<UnidadeMetrica>M2</UnidadeMetrica>
+<QtdDormitorios>3</QtdDormitorios>
+<QtdSuites>1</QtdSuites>
+<QtdBanheiros>2</QtdBanheiros>
+<QtdVagas>2</QtdVagas>
+<Observacao><![CDATA[Casa duplex no Cidade Nova — Cidade Nova, Governador Valadares/MG. Casa duplex moderna com 160 m² de área construída, 1 suíte master + 2 dormitórios, sala de estar e jantar, cozinha, lavabo, banheiro social, área gourmet integrada e garagem para duas caminhonetes. Endereço e visita pessoalmente, mediante agendamento. Gílson Chaves — construtor e corretor de imóveis, CRECI-MG 35.441 — WhatsApp (33) 98851-7855.]]></Observacao>
+<TipoOferta>1</TipoOferta>
+<Fotos>
+<Foto>
+<NomeArquivo>GC065.jpg</NomeArquivo>
+<URLArquivo>https://gilsonchavescorretor.github.io/imoveis/GC065.jpg</URLArquivo>
+<Principal>1</Principal>
+<Alterada>0</Alterada>
+</Foto>
+</Fotos>
+</Imovel>
+<Imovel>
+<Creci>35441</Creci>
+<CodigoCliente>35441</CodigoCliente>
+<CodigoImovel>GC066</CodigoImovel>
+<TipoImovel>Rural</TipoImovel>
+<SubTipoImovel>Chácara</SubTipoImovel>
+<CategoriaImovel>Padrão</CategoriaImovel>
+<Cidade><![CDATA[Governador Valadares]]></Cidade>
+<Bairro><![CDATA[Santo Antônio do Pontal]]></Bairro>
+<CEP>35010040</CEP>
+<UF>MG</UF>
+<PrecoVenda>1300000.00</PrecoVenda>
+<PrecoLocacao></PrecoLocacao>
+<PrecoLocacaoTemporada></PrecoLocacaoTemporada>
+<AreaUtil>500</AreaUtil>
+<UnidadeMetrica>M2</UnidadeMetrica>
+<QtdSuites>1</QtdSuites>
+<Observacao><![CDATA[Chácara de dois alqueires em Santo Antônio do Pontal — Santo Antônio do Pontal, Governador Valadares/MG. Chácara com dois alqueires e casa de aproximadamente 500 m² de área construída, suíte master com closet e móveis planejados. Endereço e visita pessoalmente, mediante agendamento. Gílson Chaves — construtor e corretor de imóveis, CRECI-MG 35.441 — WhatsApp (33) 98851-7855.]]></Observacao>
+<TipoOferta>1</TipoOferta>
+<Fotos>
+<Foto>
+<NomeArquivo>GC066.jpg</NomeArquivo>
+<URLArquivo>https://gilsonchavescorretor.github.io/imoveis/GC066.jpg</URLArquivo>
+<Principal>1</Principal>
+<Alterada>0</Alterada>
+</Foto>
+</Fotos>
+</Imovel>
+<Imovel>
+<Creci>35441</Creci>
+<CodigoCliente>35441</CodigoCliente>
+<CodigoImovel>GC067</CodigoImovel>
+<TipoImovel>Rural</TipoImovel>
+<SubTipoImovel>Chácara</SubTipoImovel>
+<CategoriaImovel>Padrão</CategoriaImovel>
+<Cidade><![CDATA[Governador Valadares]]></Cidade>
+<Bairro><![CDATA[Santo Antônio do Pontal]]></Bairro>
+<CEP>35010040</CEP>
+<UF>MG</UF>
+<PrecoVenda>1600000.00</PrecoVenda>
+<PrecoLocacao></PrecoLocacao>
+<PrecoLocacaoTemporada></PrecoLocacaoTemporada>
+<AreaUtil>570</AreaUtil>
+<AreaTotal>2650</AreaTotal>
+<UnidadeMetrica>M2</UnidadeMetrica>
+<Piscina>1</Piscina>
+<Observacao><![CDATA[Chácara em Santo Antônio do Pontal — Santo Antônio do Pontal, Governador Valadares/MG. Chácara com 2.650 m² de terreno e casa de aproximadamente 570 m² de área construída, piscina com hidro e cascata e móveis planejados na área gourmet, cozinha e banheiros. Endereço e visita pessoalmente, mediante agendamento. Gílson Chaves — construtor e corretor de imóveis, CRECI-MG 35.441 — WhatsApp (33) 98851-7855.]]></Observacao>
+<TipoOferta>1</TipoOferta>
+<Fotos>
+<Foto>
+<NomeArquivo>GC067.jpg</NomeArquivo>
+<URLArquivo>https://gilsonchavescorretor.github.io/imoveis/GC067.jpg</URLArquivo>
+<Principal>1</Principal>
+<Alterada>0</Alterada>
+</Foto>
+</Fotos>
+</Imovel>
+<Imovel>
+<Creci>35441</Creci>
+<CodigoCliente>35441</CodigoCliente>
+<CodigoImovel>GC068</CodigoImovel>
+<TipoImovel>Casa</TipoImovel>
+<SubTipoImovel>Casa Padrão</SubTipoImovel>
+<CategoriaImovel>Duplex</CategoriaImovel>
+<Cidade><![CDATA[Governador Valadares]]></Cidade>
+<Bairro><![CDATA[Belvedere]]></Bairro>
+<CEP>35010040</CEP>
+<UF>MG</UF>
+<PrecoVenda>1500000.00</PrecoVenda>
+<PrecoLocacao></PrecoLocacao>
+<PrecoLocacaoTemporada></PrecoLocacaoTemporada>
+<AreaUtil>207.84</AreaUtil>
+<UnidadeMetrica>M2</UnidadeMetrica>
+<QtdDormitorios>4</QtdDormitorios>
+<QtdSuites>3</QtdSuites>
+<QtdBanheiros>4</QtdBanheiros>
+<QtdVagas>3</QtdVagas>
+<Observacao><![CDATA[Casa duplex em lote inteiro no Belvedere — Belvedere, Governador Valadares/MG. Casa duplex moderna de alto padrão com 207,84 m² de área construída, 1 quarto + 3 suítes (1 master), sala de estar e jantar, cozinha, banheiro social, varanda, home office, área gourmet e garagem para três carros. Endereço e visita pessoalmente, mediante agendamento. Gílson Chaves — construtor e corretor de imóveis, CRECI-MG 35.441 — WhatsApp (33) 98851-7855.]]></Observacao>
+<TipoOferta>1</TipoOferta>
+<Fotos>
+<Foto>
+<NomeArquivo>GC068.jpg</NomeArquivo>
+<URLArquivo>https://gilsonchavescorretor.github.io/imoveis/GC068.jpg</URLArquivo>
+<Principal>1</Principal>
+<Alterada>0</Alterada>
+</Foto>
+</Fotos>
+</Imovel>
+<Imovel>
+<Creci>35441</Creci>
+<CodigoCliente>35441</CodigoCliente>
+<CodigoImovel>GC069</CodigoImovel>
+<TipoImovel>Casa</TipoImovel>
+<SubTipoImovel>Casa Padrão</SubTipoImovel>
+<CategoriaImovel>Duplex</CategoriaImovel>
+<Cidade><![CDATA[Governador Valadares]]></Cidade>
+<Bairro><![CDATA[Grã Duquesa]]></Bairro>
+<CEP>35010040</CEP>
+<UF>MG</UF>
+<PrecoVenda>1500000.00</PrecoVenda>
+<PrecoLocacao></PrecoLocacao>
+<PrecoLocacaoTemporada></PrecoLocacaoTemporada>
+<AreaUtil>200</AreaUtil>
+<UnidadeMetrica>M2</UnidadeMetrica>
+<QtdDormitorios>3</QtdDormitorios>
+<QtdSuites>3</QtdSuites>
+<QtdBanheiros>4</QtdBanheiros>
+<QtdVagas>2</QtdVagas>
+<Observacao><![CDATA[Casa duplex de alto padrão na Grã Duquesa — Grã Duquesa, Governador Valadares/MG. Casa duplex moderna de alto padrão com 200 m² de área construída, 3 suítes (1 master), home office, sala de estar e jantar, cozinha, lavabo, área gourmet com entrada independente, jacuzzi e garagem para duas caminhonetes. Endereço e visita pessoalmente, mediante agendamento. Gílson Chaves — construtor e corretor de imóveis, CRECI-MG 35.441 — WhatsApp (33) 98851-7855.]]></Observacao>
+<TipoOferta>1</TipoOferta>
+<Fotos>
+<Foto>
+<NomeArquivo>GC069.jpg</NomeArquivo>
+<URLArquivo>https://gilsonchavescorretor.github.io/imoveis/GC069.jpg</URLArquivo>
+<Principal>1</Principal>
+<Alterada>0</Alterada>
+</Foto>
+</Fotos>
+</Imovel>
+</Imoveis>
+</Carga>
